@@ -1,0 +1,127 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+public import ComplexHardyQuotient
+
+-- Compared theorems (11)
+#print axioms ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0
+#print axioms ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint
+#print axioms ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex
+#print axioms ComplexHardyQuotient.not_dense_NA_strictConvex
+#print axioms ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two
+#print axioms ComplexHardyQuotient.not_hasPropertyB_strictConvex
+#print axioms ComplexHardyQuotient.not_hasPropertyB_piLp
+#print axioms ComplexHardyQuotient.not_hasPropertyB_euclideanTwo
+#print axioms ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints
+#print axioms ComplexHardyQuotient.norm_explicitOpT0
+#print axioms ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one
+
+-- Supporting public theorems and lemmas (104)
+#print axioms ComplexHardyQuotient.add_mem_analyticC
+#print axioms ComplexHardyQuotient.ae_norm_le_LInfty
+#print axioms ComplexHardyQuotient.blaschkeFactor_mem_analyticC
+#print axioms ComplexHardyQuotient.blaschkeFactor_mul
+#print axioms ComplexHardyQuotient.const_mem_analyticC
+#print axioms ComplexHardyQuotient.dense_quotientMap_L1Supported
+#print axioms ComplexHardyQuotient.dense_span_fourierLp1
+#print axioms ComplexHardyQuotient.dualIsometryHInfty_apply
+#print axioms ComplexHardyQuotient.dualMap_injective
+#print axioms ComplexHardyQuotient.dualMap_quotientMap
+#print axioms ComplexHardyQuotient.dualMap_surjective_with_bound
+#print axioms ComplexHardyQuotient.eq_explicitOpT0_of_isExplicitOpT0
+#print axioms ComplexHardyQuotient.eq_zero_of_fourierCoeff_eq_zero
+#print axioms ComplexHardyQuotient.exists_ball_rank_ge_two
+#print axioms ComplexHardyQuotient.exists_minimal_L1_rep
+#print axioms ComplexHardyQuotient.exists_poly_approx_H1Zero
+#print axioms ComplexHardyQuotient.exists_two_linIndep_of_two_le_rank
+#print axioms ComplexHardyQuotient.exp_mem_analyticC
+#print axioms ComplexHardyQuotient.exp_sub_one_mem_H1Zero
+#print axioms ComplexHardyQuotient.factor_multiset_no_unit_roots
+#print axioms ComplexHardyQuotient.factor_poly_no_unit_roots
+#print axioms ComplexHardyQuotient.fejerKernel_apply
+#print axioms ComplexHardyQuotient.fejerKernel_eq_norm_sq
+#print axioms ComplexHardyQuotient.fejerKernel_nonneg
+#print axioms ComplexHardyQuotient.fejerMeanLp_add
+#print axioms ComplexHardyQuotient.fejerMeanLp_mem_H1Zero
+#print axioms ComplexHardyQuotient.fejerMeanLp_smul
+#print axioms ComplexHardyQuotient.fejerMeanLp_sub
+#print axioms ComplexHardyQuotient.fejerMean_apply
+#print axioms ComplexHardyQuotient.fejerMean_eq_integral
+#print axioms ComplexHardyQuotient.fejerMean_fourierLp1
+#print axioms ComplexHardyQuotient.fourierCoeffCLM_apply
+#print axioms ComplexHardyQuotient.fourierCoeff_eq_CLM_toLp
+#print axioms ComplexHardyQuotient.fourierCoeff_fourierLp1
+#print axioms ComplexHardyQuotient.fourierCoeff_fourier_one
+#print axioms ComplexHardyQuotient.fourierCoeff_mul_L2
+#print axioms ComplexHardyQuotient.fourierCoeff_smul_C
+#print axioms ComplexHardyQuotient.fourierCoeff_sum_C
+#print axioms ComplexHardyQuotient.fourierCoeff_zero_of_all_le_zero_mul
+#print axioms ComplexHardyQuotient.fourierLp1_coeFn
+#print axioms ComplexHardyQuotient.fourierLp1_mem_H1Zero
+#print axioms ComplexHardyQuotient.fourierLp1_mem_HInfty
+#print axioms ComplexHardyQuotient.fourier_mem_analyticC
+#print axioms ComplexHardyQuotient.fourier_one_mul
+#print axioms ComplexHardyQuotient.fourier_one_neg
+#print axioms ComplexHardyQuotient.fourier_one_sub
+#print axioms ComplexHardyQuotient.fourier_one_zero
+#print axioms ComplexHardyQuotient.funcA_quotientMap
+#print axioms ComplexHardyQuotient.funcA_vecU
+#print axioms ComplexHardyQuotient.funcA_vecV
+#print axioms ComplexHardyQuotient.funcB_quotientMap
+#print axioms ComplexHardyQuotient.funcB_vecU
+#print axioms ComplexHardyQuotient.funcB_vecV
+#print axioms ComplexHardyQuotient.hardyQuotientCompleteSpace
+#print axioms ComplexHardyQuotient.hardyQuotientNontrivial
+#print axioms ComplexHardyQuotient.integrable_LInfty_mul_L1
+#print axioms ComplexHardyQuotient.integral_fejerKernel
+#print axioms ComplexHardyQuotient.integral_norm_fejerKernel
+#print axioms ComplexHardyQuotient.isClosed_H1Zero
+#print axioms ComplexHardyQuotient.isClosed_analyticC
+#print axioms ComplexHardyQuotient.isExplicitOpT0_explicitOpT0
+#print axioms ComplexHardyQuotient.liftToQuotient_quotientMap
+#print axioms ComplexHardyQuotient.mul_mem_analyticC
+#print axioms ComplexHardyQuotient.norm_blaschkeFactor
+#print axioms ComplexHardyQuotient.norm_dualMap
+#print axioms ComplexHardyQuotient.norm_dualMap_le
+#print axioms ComplexHardyQuotient.norm_fejerKernel_eq_re
+#print axioms ComplexHardyQuotient.norm_fejerMeanLp_le
+#print axioms ComplexHardyQuotient.norm_fejerMean_le_sup
+#print axioms ComplexHardyQuotient.norm_fourierCoeffCLM_le
+#print axioms ComplexHardyQuotient.norm_fourierCoeff_le_L1
+#print axioms ComplexHardyQuotient.norm_fourierCoeff_sub_le_C
+#print axioms ComplexHardyQuotient.norm_fourierLp1
+#print axioms ComplexHardyQuotient.norm_fourier_one
+#print axioms ComplexHardyQuotient.norm_funcA
+#print axioms ComplexHardyQuotient.norm_funcA_le
+#print axioms ComplexHardyQuotient.norm_funcB
+#print axioms ComplexHardyQuotient.norm_funcB_le
+#print axioms ComplexHardyQuotient.norm_integral_LInfty_mul_L1_le
+#print axioms ComplexHardyQuotient.norm_liftToQuotient_le
+#print axioms ComplexHardyQuotient.norm_pairL1_le
+#print axioms ComplexHardyQuotient.norm_smul_clm
+#print axioms ComplexHardyQuotient.norm_vecU
+#print axioms ComplexHardyQuotient.norm_vecV
+#print axioms ComplexHardyQuotient.one_mem_analyticC
+#print axioms ComplexHardyQuotient.pairL1_apply
+#print axioms ComplexHardyQuotient.pairL1_eq_zero_of_mem_H1Zero
+#print axioms ComplexHardyQuotient.pairL1_fourierLp1
+#print axioms ComplexHardyQuotient.pow_mem_analyticC
+#print axioms ComplexHardyQuotient.rank_span_singleton_complex
+#print axioms ComplexHardyQuotient.real_exp_sub_le_mul
+#print axioms ComplexHardyQuotient.smul_mem_analyticC
+#print axioms ComplexHardyQuotient.sqrtFactor_mem_analyticC
+#print axioms ComplexHardyQuotient.sqrtFactor_sq
+#print axioms ComplexHardyQuotient.strictConvexSpace_piLp
+#print axioms ComplexHardyQuotient.sub_mem_analyticC
+#print axioms ComplexHardyQuotient.sum_mem_analyticC
+#print axioms ComplexHardyQuotient.tendsto_fejerMeanLp
+#print axioms ComplexHardyQuotient.tendsto_fejerMeanLp_fourierLp1
+#print axioms ComplexHardyQuotient.tendsto_fejerWeight
+#print axioms ComplexHardyQuotient.tsum_mem_analyticC
+#print axioms ComplexHardyQuotient.two_le_rank_of_two_linIndep
+#print axioms ComplexHardyQuotient.vecU_ne_zero
+#print axioms ComplexHardyQuotient.zero_mem_analyticC

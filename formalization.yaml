@@ -1,0 +1,301 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Norm-Attaining Operators from Complex L¹(𝕋)/H¹₀ into Strictly Convex Spaces Have Rank at Most One"
+  description: "For complex scalars only, let X = L¹(𝕋)/H¹₀ on the unit circle with normalized Haar measure. This pure-kernel Lean 4 package proves H¹₀ is closed, X* ≅ H∞ via ⟨f, Q g⟩ = ∫ f g dm, and every norm-one complex-linear T : X → F attaining its norm at an extreme point of B_F has rank one. Hence for every strictly convex complex Banach space F with dim F ≥ 2 (including complex ℓ_p^n for 1 < p < ∞, n ≥ 2, and ℓ₂²), every operator in NA(X, F) has rank ≤ 1, no finite-rank operator of rank ≥ 2 lies in the closure of NA(X, F), NA(X, F) is not dense, and F fails Lindenstrauss property B. Also proves open-extreme-points rank-two non-approximability and norm √2, distance 1 for T₀(Q g) = (∫ g dm, ∫ z g dm). Does not resolve the real-scalar question. Zero sorry in proofs, zero native_decide, standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/finite-rank-complex-hardy-quotient"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.FA"]
+  msc2020: ["46B04", "46B20", "46J15", "47A30"]
+
+sources:
+  - title: "Norm-Attaining Operators from Complex L¹(𝕋)/H¹₀ into Strictly Convex Spaces Have Rank at Most One"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/finite-rank-complex-hardy-quotient"
+    type: paper
+    location: "https://mathdiscoveries.org/results/finite-rank-complex-hardy-quotient"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Standalone formalization archive (complex scalars only; 11 compared declarations). Does not resolve the real-scalar finite-rank norm-attaining density question. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "A proof that every Banach space is subreflexive"
+    authors:
+      - "Errett Bishop"
+      - "R. R. Phelps"
+    id: "https://doi.org/10.1090/S0002-9904-1961-10514-4"
+    type: paper
+    location: "https://doi.org/10.1090/S0002-9904-1961-10514-4"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bull. Amer. Math. Soc. 67 (1961), no. 1, 97-98; density of norm-attaining functionals on any Banach space."
+  - title: "On operators which attain their norm"
+    authors:
+      - "Joram Lindenstrauss"
+    id: "https://doi.org/10.1007/BF02759700"
+    type: paper
+    location: "https://doi.org/10.1007/BF02759700"
+    relationship: background
+    author_endorsement: n/a
+    note: "Israel J. Math. 1 (1963), no. 3, 139-148; introduces property B and the strictly convex c_0 renorming."
+  - title: "On dentability and the Bishop-Phelps property"
+    authors:
+      - "Jean Bourgain"
+    id: "https://doi.org/10.1007/BF02760634"
+    type: paper
+    location: "https://doi.org/10.1007/BF02760634"
+    relationship: background
+    author_endorsement: n/a
+    note: "Israel J. Math. 28 (1977), no. 4, 265-271; Radon-Nikodym property implies density of norm-attaining operators."
+  - title: "On the predual of H^infty"
+    authors:
+      - "Tsuyoshi Ando"
+    id: "https://zbmath.org/?q=an:0384.46035"
+    type: paper
+    location: "https://zbmath.org/?q=an:0384.46035"
+    relationship: background
+    author_endorsement: n/a
+    note: "Commentat. Math., Spec. Vol. I (1978), 33-40 (Zbl 0384.46035; metadata and secondary attribution via Clouatre-Davidson 2015); uniqueness of the predual L^1(T)/H^1_0 of H^infty and absence of extreme points in its unit ball."
+  - title: "Denseness of norm-attaining operators into strictly convex spaces"
+    authors:
+      - "María D. Acosta"
+    id: "https://doi.org/10.1017/S0308210500019296"
+    type: paper
+    location: "https://doi.org/10.1017/S0308210500019296"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proc. Roy. Soc. Edinburgh Sect. A 129 (1999), no. 6, 1107-1114 (abstract read; summarized via Acosta 2006 Theorem 28); infinite-dimensional strictly convex / C-rotund failure of property B."
+  - title: "A counterexample to the Bishop-Phelps Theorem in complex spaces"
+    authors:
+      - "Victor Lomonosov"
+    id: "https://doi.org/10.1007/BF02810578"
+    type: paper
+    location: "https://doi.org/10.1007/BF02810578"
+    relationship: background
+    author_endorsement: n/a
+    note: "Israel J. Math. 115 (2000), 25-28 (author preprint dated August 30, 1998 read in full); failure of complex Bishop-Phelps for functionals on a bounded convex subset S of the predual of H^infinity."
+  - title: "The Bishop-Phelps Theorem Fails for Uniform Non-selfadjoint Dual Operator Algebras"
+    authors:
+      - "Victor Lomonosov"
+    id: "https://doi.org/10.1006/jfan.2001.3754"
+    type: paper
+    location: "https://doi.org/10.1006/jfan.2001.3754"
+    relationship: background
+    author_endorsement: n/a
+    note: "J. Funct. Anal. 185 (2001), 214-219 (author manuscript read in full); scalar support functionals on state sets of uniform dual operator algebras."
+  - title: "Denseness of norm attaining mappings"
+    authors:
+      - "María D. Acosta"
+    id: "https://www.rac.es/ficheros/doc/00231.pdf"
+    type: paper
+    location: "https://www.rac.es/ficheros/doc/00231.pdf"
+    relationship: background
+    author_endorsement: n/a
+    note: "RACSAM 100 (2006), 9-30; Theorem 28 surveys infinite-dimensional strictly convex / C-rotund failure of Lindenstrauss's property B and lists finite-dimensional property B as open."
+  - title: "Bounded Analytic Functions"
+    authors:
+      - "John B. Garnett"
+    id: "https://doi.org/10.1007/0-387-49763-3"
+    type: book
+    location: "https://doi.org/10.1007/0-387-49763-3"
+    relationship: background
+    author_endorsement: n/a
+    note: "Graduate Texts in Mathematics, Springer (2007); classical Hardy-space textbook background."
+  - title: "A survey on Lipschitz-free Banach spaces"
+    authors:
+      - "Gilles Godefroy"
+    id: "https://doi.org/10.14708/cm.v55i2.1104"
+    type: paper
+    location: "https://bibliotekanauki.pl/articles/746348.pdf"
+    relationship: background
+    author_endorsement: n/a
+    note: "Comment. Math. 55 (2015), no. 2, 89-118 (Section 5 and Problem 6.7 read); discusses L^1(T) -> l_2^2 and finite-dimensional norm-attaining density."
+  - title: "The unit ball of the predual of H^infty(B_d) has no extreme points"
+    authors:
+      - "Raphaël Clouâtre"
+      - "Kenneth R. Davidson"
+    id: "https://doi.org/10.1090/proc/12964"
+    type: paper
+    location: "https://arxiv.org/abs/1504.01016"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proc. Amer. Math. Soc. 144 (2015), no. 4, 1575-1580 (arXiv:1504.01016v2 read); higher-dimensional generalization of Ando (1978) on the predual of H^infty."
+  - title: "The version for compact operators of Lindenstrauss properties A and B"
+    authors:
+      - "Miguel Martín"
+    id: "https://doi.org/10.1007/s13398-015-0219-5"
+    type: paper
+    location: "https://arxiv.org/abs/1502.07084"
+    relationship: background
+    author_endorsement: n/a
+    note: "Revista de la Real Academia de Ciencias Exactas, Físicas y Naturales. Serie A. Matemáticas 110 (2016), 269-284 (arXiv:1502.07084 read); Question 1.7 asks whether every finite-dimensional real or complex Banach space has property B."
+  - title: "Some geometric properties of Read's space"
+    authors:
+      - "Vladimir Kadets"
+      - "Ginés López"
+      - "Miguel Martín"
+    id: "https://arxiv.org/abs/1704.00791"
+    type: paper
+    location: "https://arxiv.org/abs/1704.00791"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1704.00791v2 (abstract read); background on proximinal subspaces and functionals on Read's space."
+  - title: "Equivalent norms with an extremely nonlineable set of norm attaining functionals"
+    authors:
+      - "Vladimir Kadets"
+      - "Ginés López Pérez"
+      - "Miguel Martín"
+      - "Dirk Werner"
+    id: "https://arxiv.org/abs/1709.01756"
+    type: paper
+    location: "https://arxiv.org/abs/1709.01756"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1709.01756v3 (abstract read); background on algebraic structure of norm-attaining functionals."
+  - title: "Norm attaining operators of finite rank"
+    authors:
+      - "Vladimir Kadets"
+      - "Ginés López"
+      - "Miguel Martín"
+      - "Dirk Werner"
+    id: "https://doi.org/10.1515/9783110656756-013"
+    type: paper
+    location: "https://arxiv.org/abs/1905.08272"
+    relationship: background
+    author_endorsement: n/a
+    note: "In The Mathematical Legacy of Victor Lomonosov, De Gruyter (2020), 157-188 (arXiv:1905.08272v2 read); Problem 2.1 asks whether rank-two norm-attaining operators always exist over the reals."
+  - title: "Norm-attaining tensors and nuclear operators"
+    authors:
+      - "Sheldon Dantas"
+      - "Mingu Jung"
+      - "Óscar Roldán"
+      - "Abraham Rueda Zoca"
+    id: "https://arxiv.org/abs/2006.09871"
+    type: paper
+    location: "https://arxiv.org/abs/2006.09871"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2006.09871v4 (Example 3.12(a) and Remark 3.14 read); contrasts L^1(T) tensor attainment with operator attainment into l_2^2."
+  - title: "Modulus support functionals, Rajchman measures and peak functions"
+    authors:
+      - "Leonid Golinskii"
+      - "Vladimir Kadets"
+    id: "https://doi.org/10.1007/s13398-020-00974-5"
+    type: paper
+    location: "https://arxiv.org/abs/2008.00845"
+    relationship: background
+    author_endorsement: n/a
+    note: "Revista de la Real Academia de Ciencias Exactas, Físicas y Naturales. Serie A. Matemáticas 115 (2021), 52 (arXiv:2008.00845v1 Section 2 read); modulus support functionals on Lomonosov's set S in L^1(T)/H^1_0."
+  - title: "Norm attaining operators into locally asymptotically midpoint uniformly convex Banach spaces"
+    authors:
+      - "Audrey Fovelle"
+    id: "https://arxiv.org/abs/2402.19067"
+    type: paper
+    location: "https://arxiv.org/abs/2402.19067"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2402.19067v1 (abstract read); infinite-dimensional target ranges failing property B."
+  - title: "A Banach space whose set of norm-attaining functionals is algebraically trivial"
+    authors:
+      - "Miguel Martín"
+    id: "https://doi.org/10.1016/j.jfa.2024.110815"
+    type: paper
+    location: "https://arxiv.org/abs/2406.07273"
+    relationship: background
+    author_endorsement: n/a
+    note: "J. Funct. Anal. 288 (2025), 110815 (arXiv:2406.07273v3 read); notes it remains open over R whether NA(X, l_2^2) can lack rank-two operators."
+  - title: "On the Bollobás theorem for complex C(K)-spaces"
+    authors:
+      - "Sheldon Dantas"
+      - "Helena del Río"
+    id: "https://arxiv.org/abs/2607.22228"
+    type: paper
+    location: "https://arxiv.org/abs/2607.22228"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2607.22228v1 (abstract read); positive Bollobas density results on complex C(K) spaces."
+  - title: "Projective norm-attainments and their implications"
+    authors:
+      - "Manwook Han"
+      - "Sun Kwang Kim"
+      - "Miguel Martín"
+      - "Abraham Rueda Zoca"
+    id: "https://arxiv.org/abs/2607.28054"
+    type: paper
+    location: "https://arxiv.org/abs/2607.28054"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2607.28054v2 (abstract read); projective tensor/bilinear norm-attainment on L^1(T) -> l_2^2."
+  - title: "Norm-attaining operators on renormings of c_0"
+    authors:
+      - "Manwook Han"
+      - "Miguel Martín"
+      - "Daniel L. Rodríguez-Vidanes"
+    id: "https://arxiv.org/abs/2611.28352"
+    type: paper
+    location: "https://arxiv.org/abs/2611.28352"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2611.28352v2 (introduction read); raises the real-scalar possibility that every nonzero operator in NA(X, l_2^2) has rank one."
+
+related_formalizations: []
+
+status:
+  scope: "Formalizes all 11 of 11 compared declarations (all 11 flagged is_main: true in ComplexHardyQuotient/fidelity.json under the Comparator-target convention, and grouped editorially in the companion paper as 6 main operator results and 5 supporting propositions/specializations; complex scalars only) for X = L¹(𝕋)/H¹₀ in pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0): rank-one rigidity at extreme points (paper Theorem 1), strictly convex rank bound, finite-rank closure exclusion, and failure of Lindenstrauss property B (paper Corollaries 2-4), open-extreme-points rank-two non-approximability (paper Theorem 5), exact distance 1 for T₀ (paper Proposition 6), plus supporting classical duality X* = H∞ and T₀ construction (paper Proposition 7), non-density and concrete ℓ_p^n(ℂ) / ℓ₂²(ℂ) specializations (paper Corollaries 8-10), and exact norm √2 for T₀ (paper Proposition 11). Does not resolve the real-scalar finite-dimensional property B question. Zero sorry in proof modules (Challenge.lean holds 11 intentional Palomar Comparator sorry placeholders), zero native_decide, standard axioms only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build"
+      prompting_notes: "The human maintainer built and operated the automated discovery and formalization pipeline; AI systems derived the proof, authored the standalone Lean 4 package, and performed automated statement-fidelity checks."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None; all 11 compared declarations formalize the full complex-scalar statements (complex scalars only; does not address real-scalar finite-rank norm-attaining density)."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity checks)"
+  notes: "An automated statement-fidelity review recorded in ComplexHardyQuotient/fidelity.json mapped and compared all 11 formal theorem statements (all 11 marked is_main: true in ComplexHardyQuotient/fidelity.json as Comparator targets, corresponding to the companion paper's editorial grouping of 6 main results and 5 supporting results) and all 13 specification definitions against the informal complex-scalar mathematical statements, checking quantifiers, Fourier conventions, complex scalar hypotheses, all 9 canonical hypothesis-satisfiability witnesses (with 2 binder-free theorems marked inapplicable), all 3 flagged API signoffs, and all 16 affirmative/negative calibration tests in ComplexHardyQuotient/Sanity.lean. Locally, the Lean 4.35.0 kernel checks the implementation library ComplexHardyQuotient and all 115 Verify.lean axiom queries with zero sorry in proofs, zero native_decide, and standard axioms only; Challenge.lean holds 11 intentional Palomar Comparator sorry placeholders, and Palomar Comparator verification of Solution.lean against Challenge.lean runs after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "ComplexHardyQuotient"
+  theorems:
+    - name: "dual_isometry_HInfty_and_explicitOpT0"
+      informal: "H¹₀ is closed in L¹(𝕋), the bilinear pairing ⟨f, Q g⟩ = ∫ f g dm identifies X* isometrically with H∞, and T₀(Q g) = (∫ g dm, ∫ z g dm) defines a bounded complex-linear operator X → ℓ₂²(ℂ)."
+    - name: "rank_eq_one_of_attainsNorm_extremePoint"
+      informal: "For any complex Banach space F and norm-one bounded complex-linear operator T : X → F, if ‖x‖ = 1, ‖T x‖ = 1, and T x is an extreme point of B_F, then T has complex rank one."
+    - name: "rank_le_one_of_mem_NA_strictConvex"
+      informal: "For every strictly convex complex Banach space F, every operator in NA(X, F) has complex rank at most one."
+    - name: "not_dense_NA_strictConvex"
+      informal: "For every strictly convex complex Banach space F with dim_ℂ F ≥ 2, NA(X, F) is not operator-norm dense in L(X, F)."
+    - name: "not_mem_closure_NA_of_finite_rank_ge_two"
+      informal: "For every strictly convex complex Banach space F, no finite-rank operator T ∈ L(X, F) of rank ≥ 2 lies in the operator-norm closure of NA(X, F)."
+    - name: "not_hasPropertyB_strictConvex"
+      informal: "Every strictly convex complex Banach space F with dim_ℂ F ≥ 2 fails Lindenstrauss's property B."
+    - name: "not_hasPropertyB_piLp"
+      informal: "For every integer n ≥ 2 and 1 < p < ∞, complex ℓ_p^n(ℂ) is strictly convex of dimension ≥ 2, NA(X, ℓ_p^n(ℂ)) is not dense in L(X, ℓ_p^n(ℂ)), and ℓ_p^n(ℂ) fails Lindenstrauss's property B."
+    - name: "not_hasPropertyB_euclideanTwo"
+      informal: "Complex ℓ₂²(ℂ) is strictly convex, NA(X, ℓ₂²(ℂ)) is not dense in L(X, ℓ₂²(ℂ)), and ℓ₂²(ℂ) fails Lindenstrauss's property B."
+    - name: "exists_rank_two_not_mem_closure_NA_of_open_extremePoints"
+      informal: "For every complex Banach space F with dim_ℂ F ≥ 2 whose extreme points of B_F contain a nonempty relatively open subset of S_F, some rank-two operator in L(X, F) lies outside the operator-norm closure of NA(X, F)."
+    - name: "norm_explicitOpT0"
+      informal: "The explicit operator T₀(Q g) = (∫ g dm, ∫ z g dm) from X to ℓ₂²(ℂ) has operator norm ‖T₀‖ = √2."
+    - name: "infDist_explicitOpT0_NA_eq_one"
+      informal: "The operator-norm distance from T₀ to NA(X, ℓ₂²(ℂ)) is exactly 1."

@@ -1,0 +1,349 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "files": [
+    {
+      "path": "ComplexHardyQuotient/Corollaries.lean",
+      "source_sha256": "efd9a33298907ec655eaac90e0db0753708c6c08b60aeca9728ed978af271026",
+      "source_lines": 436,
+      "reader_sha256": "efd9a33298907ec655eaac90e0db0753708c6c08b60aeca9728ed978af271026",
+      "reader_lines": 436,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "d2af4f1364d31ac24419d9f150ec26f87bb38ae7182e64aba6e6e52612ff6241",
+      "dossier_code_sha256": "fedd1f3291727c14f56e9585e0c255a803c806a218aff95f191ea3caf8437dce",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "mod_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "mod_doc"
+        ],
+        [
+          363,
+          false,
+          "decl_doc"
+        ],
+        [
+          377,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ComplexHardyQuotient/Fejer.lean",
+      "source_sha256": "c82b87302742b6a65a322660b23b8eed5eb08602ed9a58bd3f26e8f5d6bc3639",
+      "source_lines": 749,
+      "reader_sha256": "c82b87302742b6a65a322660b23b8eed5eb08602ed9a58bd3f26e8f5d6bc3639",
+      "reader_lines": 749,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "d9e54a4d723b86ceaa0d678990524eeaca87595d77b2e891ec4693728e6e6f82",
+      "dossier_code_sha256": "ae61da665e59f79a98b22a18f0623b3b6e6def30fca85d4e0c86d91c540f2d52",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "mod_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "mod_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          372,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          548,
+          false,
+          "decl_doc"
+        ],
+        [
+          551,
+          false,
+          "decl_doc"
+        ],
+        [
+          595,
+          false,
+          "decl_doc"
+        ],
+        [
+          606,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ComplexHardyQuotient/Sanity.lean",
+      "source_sha256": "d07e8586d716b73d0843dbea5bbfb3cfec635124eeb69a67d9a925041174768a",
+      "source_lines": 772,
+      "reader_sha256": "0f82a13fdc2eb1aa7c6e8c1983641664084e599fa3f60743cb7f163b4a1140e7",
+      "reader_lines": 772,
+      "summary": "standalone module imports normalized Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "dc00c04f37ec0289118ecce6c1aed30b760cde3fe25187a0f4c140fd5c7e64c1",
+      "dossier_code_sha256": "b0ea1a04d75428e36e923981f31fa9f0ea06008e62dfb73b4754141de6c70012",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          174,
+          false,
+          "mod_doc"
+        ],
+        [
+          236,
+          false,
+          "mod_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          328,
+          false,
+          "decl_doc"
+        ],
+        [
+          583,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ComplexHardyQuotient/Theorem3Prop4.lean",
+      "source_sha256": "730b8275d1f657dfb508be4068fe85a0aa7d06e185ee2010f6249ee6fba5b146",
+      "source_lines": 485,
+      "reader_sha256": "730b8275d1f657dfb508be4068fe85a0aa7d06e185ee2010f6249ee6fba5b146",
+      "reader_lines": 485,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "400ea5e8eb27a25790a34ca4b642cd092ad5b31a4fbbfcc26fe7a804147ddce4",
+      "dossier_code_sha256": "f37190ab2a9c7ef86e24cb63441a2cdb911bb679d55074518fd7c6315244da73",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "mod_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ComplexHardyQuotient/fidelity-packet.json",
+      "source_sha256": "05c685e208edb068dd2c64dc3e53bfa4e7587e6a78dc5f4d26ab338b1446a7ce",
+      "source_lines": 221,
+      "reader_sha256": "dd8b8351dca4291d50c0ddd789b638273663d7a322ed75f61ac71aaa14c42a88",
+      "reader_lines": 220,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "ComplexHardyQuotient/fidelity.json",
+      "source_sha256": "df7cac7af2539dc65616c73806219195b1f1261a37827866fea7b6fe08a876f3",
+      "source_lines": 174,
+      "reader_sha256": "ac6937d71132125b6ac3f2e6187dda5cd42ac5c02b32b049d2a6bd533b8a9bd0",
+      "reader_lines": 148,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "ComplexHardyQuotient/receipt.json",
+      "source_sha256": "70a202d77018ae44ef92b140c5b15a43e3594a1737920c6eeabf196e1770abc5",
+      "source_lines": 1865,
+      "reader_sha256": "c04c9d19fd48ecc0e49a6e0c81e4353030f41cdea2bbd9f7ffbcc744fc8b2479",
+      "reader_lines": 1480,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "2cee89e5845b5e9a76d189ee1792d817ba8e325cf922371ecae2bd7bd06a2922",
+      "source_lines": 61,
+      "reader_sha256": "4e4da44aaf8d38f06427e3938960b1b498495d61c5abdf1b2a2ed1275d81cef5",
+      "reader_lines": 63,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "15d40a812dc5cf9114c5058f87e8e40b7213e5973fb99dfeb97db46d53b8a15f",
+      "source_lines": 301,
+      "reader_sha256": "db413415fae0621f0c43503f9a9223e8cced74b043ffdb0623967cac5231cb7a",
+      "reader_lines": 301,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

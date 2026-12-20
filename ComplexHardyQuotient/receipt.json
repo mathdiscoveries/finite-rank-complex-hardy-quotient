@@ -1,0 +1,1480 @@
+{
+  "status": "PASS",
+  "verify_file": "ComplexHardyQuotient/Verify.lean",
+  "print_axioms_statements": 115,
+  "kernel_bound": true,
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 11,
+    "exact_lean_claims": 11,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 11,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "ComplexHardyQuotient",
+  "sanity_file": "ComplexHardyQuotient/Sanity.lean",
+  "source_files": 10,
+  "sources_sha256": "4a8d92971336df8668a4d719157ff6efc0f9ae8e7eea3efc119f23cc476b77af",
+  "per_file_sha256": {
+    "ComplexHardyQuotient.lean": "1f456e0aa3d7504ae089f1f2a6279a6e95d3b420e77d5edb31e39e98f59913b5",
+    "ComplexHardyQuotient/Corollaries.lean": "efd9a33298907ec655eaac90e0db0753708c6c08b60aeca9728ed978af271026",
+    "ComplexHardyQuotient/Defs.lean": "9e7cb83125695c734ccbc06fec27cd2684b1cc24f8ef607b8fa085addd65799b",
+    "ComplexHardyQuotient/Dual.lean": "84515abbbca2a3ee90f0d61eff9d813ec1dd4dbf96a6b0d68ca84d37e813d7a3",
+    "ComplexHardyQuotient/Fejer.lean": "c82b87302742b6a65a322660b23b8eed5eb08602ed9a58bd3f26e8f5d6bc3639",
+    "ComplexHardyQuotient/L1Attainment.lean": "a2e97c7199ba509f1f5dc2c21af6a09f18af67652bd4aad4b09d0f1299046f2f",
+    "ComplexHardyQuotient/Sanity.lean": "0f82a13fdc2eb1aa7c6e8c1983641664084e599fa3f60743cb7f163b4a1140e7",
+    "ComplexHardyQuotient/Theorem1.lean": "594b1ebde1eacea3d9ec28a4799d2619b1bac81d25074e0903c3d5f527bae35d",
+    "ComplexHardyQuotient/Theorem3Prop4.lean": "730b8275d1f657dfb508be4068fe85a0aa7d06e185ee2010f6249ee6fba5b146",
+    "ComplexHardyQuotient/Verify.lean": "dbceea900751838ca9e743158910bf90af8aef79a1f3ea22121e0e8caffb5427"
+  },
+  "inputs_sha256": {
+    "ComplexHardyQuotient/Verify.lean": "dbceea900751838ca9e743158910bf90af8aef79a1f3ea22121e0e8caffb5427",
+    "ComplexHardyQuotient.lean": "1f456e0aa3d7504ae089f1f2a6279a6e95d3b420e77d5edb31e39e98f59913b5",
+    "ComplexHardyQuotient/Corollaries.lean": "efd9a33298907ec655eaac90e0db0753708c6c08b60aeca9728ed978af271026",
+    "ComplexHardyQuotient/Defs.lean": "9e7cb83125695c734ccbc06fec27cd2684b1cc24f8ef607b8fa085addd65799b",
+    "ComplexHardyQuotient/Dual.lean": "84515abbbca2a3ee90f0d61eff9d813ec1dd4dbf96a6b0d68ca84d37e813d7a3",
+    "ComplexHardyQuotient/Fejer.lean": "c82b87302742b6a65a322660b23b8eed5eb08602ed9a58bd3f26e8f5d6bc3639",
+    "ComplexHardyQuotient/L1Attainment.lean": "a2e97c7199ba509f1f5dc2c21af6a09f18af67652bd4aad4b09d0f1299046f2f",
+    "ComplexHardyQuotient/Theorem1.lean": "594b1ebde1eacea3d9ec28a4799d2619b1bac81d25074e0903c3d5f527bae35d",
+    "ComplexHardyQuotient/Theorem3Prop4.lean": "730b8275d1f657dfb508be4068fe85a0aa7d06e185ee2010f6249ee6fba5b146",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b459beea72715428faa4ac28b83c72b7300dbc5630c3df62e3f86e3e784ae044"
+  },
+  "per_file_code_signatures": {
+    "ComplexHardyQuotient.lean": {
+      "code_sha256": "9925b9f6c226b354561df77776d91aa7223e98ff527e7a410a0e490fe2f21711",
+      "code_lines": 8,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ComplexHardyQuotient/Corollaries.lean": {
+      "code_sha256": "fedd1f3291727c14f56e9585e0c255a803c806a218aff95f191ea3caf8437dce",
+      "code_lines": 384,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "mod_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "mod_doc"
+        ],
+        [
+          363,
+          false,
+          "decl_doc"
+        ],
+        [
+          377,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ComplexHardyQuotient/Defs.lean": {
+      "code_sha256": "83b741e01cbba86ceff36628af671334895c050153f7cab374c11ba6a08fd073",
+      "code_lines": 71,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ComplexHardyQuotient/Dual.lean": {
+      "code_sha256": "250a99db6812e323047f3bc515180d400eb18c648f19ba395bec8a5893cbb488",
+      "code_lines": 427,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "mod_doc"
+        ],
+        [
+          409,
+          false,
+          "decl_doc"
+        ],
+        [
+          417,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ComplexHardyQuotient/Fejer.lean": {
+      "code_sha256": "ae61da665e59f79a98b22a18f0623b3b6e6def30fca85d4e0c86d91c540f2d52",
+      "code_lines": 631,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "mod_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "mod_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          372,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          548,
+          false,
+          "decl_doc"
+        ],
+        [
+          551,
+          false,
+          "decl_doc"
+        ],
+        [
+          595,
+          false,
+          "decl_doc"
+        ],
+        [
+          606,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ComplexHardyQuotient/L1Attainment.lean": {
+      "code_sha256": "2ab57e2b893e486b680c1036cbd0ff7086a1bbfe208efc30cb3e20535e162d8e",
+      "code_lines": 1158,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "mod_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ],
+        [
+          457,
+          false,
+          "mod_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          764,
+          false,
+          "mod_doc"
+        ],
+        [
+          853,
+          false,
+          "mod_doc"
+        ],
+        [
+          853,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ComplexHardyQuotient/Sanity.lean": {
+      "code_sha256": "b0ea1a04d75428e36e923981f31fa9f0ea06008e62dfb73b4754141de6c70012",
+      "code_lines": 672,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          174,
+          false,
+          "mod_doc"
+        ],
+        [
+          236,
+          false,
+          "mod_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          328,
+          false,
+          "decl_doc"
+        ],
+        [
+          583,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ComplexHardyQuotient/Theorem1.lean": {
+      "code_sha256": "15a3b821c8d0e7e977c29e8ae3d387efa322f18ac0641a7f498fe2d5d4154acf",
+      "code_lines": 1021,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          248,
+          false,
+          "mod_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ],
+        [
+          727,
+          false,
+          "mod_doc"
+        ],
+        [
+          727,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ComplexHardyQuotient/Theorem3Prop4.lean": {
+      "code_sha256": "f37190ab2a9c7ef86e24cb63441a2cdb911bb679d55074518fd7c6315244da73",
+      "code_lines": 445,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "mod_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ComplexHardyQuotient/Verify.lean": {
+      "code_sha256": "6a56f4e6678ff9a73d9aaccc45a61be63b16a4100c343ae3702f7e2d6a0c06dd",
+      "code_lines": 117,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b459beea72715428faa4ac28b83c72b7300dbc5630c3df62e3f86e3e784ae044",
+    "lakefile.toml": "2712288ad42959f61bfe918669a8fdd3920fd44ff170c9aaae4d8100d3e721f9"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "theorems": [
+      "ComplexHardyQuotient.Sanity.sanityNatMeasure_isFiniteMeasure",
+      "ComplexHardyQuotient.Sanity.sanity_quotientMap_pos",
+      "ComplexHardyQuotient.Sanity.sanity_attainsNorm_pos",
+      "ComplexHardyQuotient.Sanity.sanity_isExplicitOpT0_neg",
+      "ComplexHardyQuotient.Sanity.sanity_H1Zero_neg",
+      "ComplexHardyQuotient.Sanity.sanity_quotientMap_neg",
+      "ComplexHardyQuotient.Sanity.sanity_hasPropertyB_neg",
+      "ComplexHardyQuotient.Sanity.sanity_HInfty_pos",
+      "ComplexHardyQuotient.Sanity.witness_rank_eq_one_of_attainsNorm_extremePoint",
+      "ComplexHardyQuotient.Sanity.witness_not_dense_NA_strictConvex",
+      "ComplexHardyQuotient.Sanity.sanity_NA_pos",
+      "ComplexHardyQuotient.Sanity.sanity_fourierSubmodule_neg",
+      "ComplexHardyQuotient.Sanity.witness_infDist_explicitOpT0_NA_eq_one",
+      "ComplexHardyQuotient.Sanity.sanity_attainsNorm_neg",
+      "ComplexHardyQuotient.Sanity.witness_rank_le_one_of_mem_NA_strictConvex",
+      "ComplexHardyQuotient.Sanity.sanity_H1Zero_pos",
+      "ComplexHardyQuotient.Sanity.witness_not_hasPropertyB_strictConvex",
+      "ComplexHardyQuotient.Sanity.sanity_fourierSubmodule_pos",
+      "ComplexHardyQuotient.Sanity.witness_norm_explicitOpT0",
+      "ComplexHardyQuotient.Sanity.sanity_HInfty_neg",
+      "ComplexHardyQuotient.Sanity.sanity_isExplicitOpT0_pos",
+      "ComplexHardyQuotient.Sanity.witness_not_mem_closure_NA_of_finite_rank_ge_two",
+      "ComplexHardyQuotient.Sanity.witness_not_hasPropertyB_piLp",
+      "ComplexHardyQuotient.Sanity.sanity_NA_neg",
+      "ComplexHardyQuotient.Sanity.witness_exists_rank_two_not_mem_closure_NA_of_open_extremePoints",
+      "ComplexHardyQuotient.Sanity.sanity_hasPropertyB_pos"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 8,
+    "negative_tests": 8,
+    "errors": []
+  },
+  "declarations_verified": 115,
+  "axioms_stdout_sha256": "f96a5590b0add0d6b1f69f923e2dea1a4c27694a02a38af052c5aca81a19d50a",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0": "And (IsClosed (Submodule.setLike.coe ComplexHardyQuotient.H1Zero))   (And     (Exists fun Φ =>       ∀ (f : Subtype fun x => SetLike.instMembership.mem ComplexHardyQuotient.HInfty x)         (g : ComplexHardyQuotient.L1Circle),         Eq           (ContinuousLinearMap.funLike.coe (EquivLike.toFunLike.coe Φ f)             (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.quotientMap g))           (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun t =>             instHMul.hMul (f.val.val.cast t) (g.val.cast t)))     (Exists fun T₀ => ComplexHardyQuotient.IsExplicitOpT0 T₀))",
+      "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace Complex F] [CompleteSpace F]   (T : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.HardyQuotient F),   Eq (ContinuousLinearMap.hasOpNorm.norm T) 1 →     ∀ {x : ComplexHardyQuotient.HardyQuotient},       Eq ((Submodule.Quotient.seminormedAddCommGroup ComplexHardyQuotient.H1Zero).norm x) 1 →         Eq (inst.norm (ContinuousLinearMap.funLike.coe T x)) 1 →           Set.instMembership.mem (Set.extremePoints Real (Metric.closedBall 0 1))               (ContinuousLinearMap.funLike.coe T x) →             Eq (Module.rank Complex (Subtype fun x => SetLike.instMembership.mem T.range x)) 1",
+      "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace Complex F] [CompleteSpace F]   [StrictConvexSpace Real F] (T : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.HardyQuotient F),   Set.instMembership.mem (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F) T →     Cardinal.instLE.le (Module.rank Complex (Subtype fun x => SetLike.instMembership.mem T.range x)) 1",
+      "ComplexHardyQuotient.not_dense_NA_strictConvex": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace Complex F] [CompleteSpace F]   [StrictConvexSpace Real F],   Cardinal.instLE.le 2 (Module.rank Complex F) →     Not (Dense (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F))",
+      "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace Complex F] [CompleteSpace F]   [StrictConvexSpace Real F] (T : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.HardyQuotient F),   FiniteDimensional Complex (Subtype fun x => SetLike.instMembership.mem T.range x) →     Cardinal.instLE.le 2 (Module.rank Complex (Subtype fun x => SetLike.instMembership.mem T.range x)) →       Not (Set.instMembership.mem (closure (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)) T)",
+      "ComplexHardyQuotient.not_hasPropertyB_strictConvex": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace Complex F] [CompleteSpace F]   [StrictConvexSpace Real F], Cardinal.instLE.le 2 (Module.rank Complex F) → Not (ComplexHardyQuotient.HasPropertyB F)",
+      "ComplexHardyQuotient.not_hasPropertyB_piLp": "∀ (n : Nat),   instLENat.le 2 n →     ∀ (p : ENNReal) [inst : Fact (ENNReal.instLE.le 1 p)],       ENNReal.instPartialOrder.lt 1 p →         ENNReal.instPartialOrder.lt p ENNReal.instTop.top →           And (StrictConvexSpace Real (PiLp p fun x => Complex))             (And (Cardinal.instLE.le 2 (Module.rank Complex (PiLp p fun x => Complex)))               (And (Not (Dense (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient (PiLp p fun x => Complex))))                 (Not (ComplexHardyQuotient.HasPropertyB (PiLp p fun x => Complex)))))",
+      "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo": "And (StrictConvexSpace Real (EuclideanSpace Complex (Fin 2)))   (And (Not (Dense (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient (EuclideanSpace Complex (Fin 2)))))     (Not (ComplexHardyQuotient.HasPropertyB (EuclideanSpace Complex (Fin 2)))))",
+      "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace Complex F] [CompleteSpace F],   Cardinal.instLE.le 2 (Module.rank Complex F) →     ∀ (U : Set (Metric.sphere 0 1).Elem),       IsOpen U →         U.Nonempty →           Set.instLE.le (Set.image Subtype.val U) (Set.extremePoints Real (Metric.closedBall 0 1)) →             Exists fun T =>               And (Eq (Module.rank Complex (Subtype fun x => SetLike.instMembership.mem T.range x)) 2)                 (Not                   (Set.instMembership.mem (closure (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)) T))",
+      "ComplexHardyQuotient.norm_explicitOpT0": "∀ (T₀ : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.HardyQuotient (EuclideanSpace Complex (Fin 2))),   ComplexHardyQuotient.IsExplicitOpT0 T₀ → Eq (ContinuousLinearMap.hasOpNorm.norm T₀) (Real.sqrt 2)",
+      "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one": "∀ (T₀ : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.HardyQuotient (EuclideanSpace Complex (Fin 2))),   ComplexHardyQuotient.IsExplicitOpT0 T₀ →     Eq (Metric.infDist T₀ (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient (EuclideanSpace Complex (Fin 2))))       1",
+      "ComplexHardyQuotient.add_mem_analyticC": "∀ {f g : ContinuousMap ComplexHardyQuotient.CircleT Complex},   Set.instMembership.mem ComplexHardyQuotient.AnalyticC f →     Set.instMembership.mem ComplexHardyQuotient.AnalyticC g →       Set.instMembership.mem ComplexHardyQuotient.AnalyticC (instHAdd.hAdd f g)",
+      "ComplexHardyQuotient.ae_norm_le_LInfty": "∀ (f : ComplexHardyQuotient.LInftyCircle),   Filter.Eventually (fun t => Real.instLE.le (Complex.instNorm.norm (f.val.cast t)) (MeasureTheory.Lp.instNorm.norm f))     (MeasureTheory.ae ComplexHardyQuotient.circleMeasure)",
+      "ComplexHardyQuotient.blaschkeFactor_mem_analyticC": "∀ (α : Complex) (hα : Real.instLT.lt (Complex.instNorm.norm α) 1),   Set.instMembership.mem ComplexHardyQuotient.AnalyticC (ComplexHardyQuotient.blaschkeFactor α hα)",
+      "ComplexHardyQuotient.blaschkeFactor_mul": "∀ (α : Complex) (hα : Real.instLT.lt (Complex.instNorm.norm α) 1) (t : ComplexHardyQuotient.CircleT),   Eq     (instHMul.hMul (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.blaschkeFactor α hα) t)       (instHSub.hSub 1 (instHMul.hMul (StarRing.toStarAddMonoid.star α) (ContinuousMap.instFunLike.coe (fourier 1) t))))     (instHSub.hSub (ContinuousMap.instFunLike.coe (fourier 1) t) α)",
+      "ComplexHardyQuotient.const_mem_analyticC": "∀ (c : Complex),   Set.instMembership.mem ComplexHardyQuotient.AnalyticC (ContinuousMap.const ComplexHardyQuotient.CircleT c)",
+      "ComplexHardyQuotient.dense_quotientMap_L1Supported": "∀ {E : Set ComplexHardyQuotient.CircleT},   MeasurableSet E →     ENNReal.instPartialOrder.lt 0 (MeasureTheory.Measure.instFunLike.coe ComplexHardyQuotient.circleMeasure E) →       Eq         (Submodule.map ComplexHardyQuotient.quotientMap.toLinearMap             (ComplexHardyQuotient.L1Supported E)).topologicalClosure         Submodule.instTop.top",
+      "ComplexHardyQuotient.dense_span_fourierLp1": "Eq (Submodule.span Complex (Set.range (ComplexHardyQuotient.fourierLp1 1))).topologicalClosure Submodule.instTop.top",
+      "ComplexHardyQuotient.dualIsometryHInfty_apply": "∀ (f : Subtype fun x => SetLike.instMembership.mem ComplexHardyQuotient.HInfty x) (g : ComplexHardyQuotient.L1Circle),   Eq     (ContinuousLinearMap.funLike.coe (EquivLike.toFunLike.coe ComplexHardyQuotient.dualIsometryHInfty f)       (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.quotientMap g))     (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun t => instHMul.hMul (f.val.val.cast t) (g.val.cast t))",
+      "ComplexHardyQuotient.dualMap_injective": "Function.Injective ComplexHardyQuotient.dualMap",
+      "ComplexHardyQuotient.dualMap_quotientMap": "∀ (f : Subtype fun x => SetLike.instMembership.mem ComplexHardyQuotient.HInfty x) (g : ComplexHardyQuotient.L1Circle),   Eq     (ContinuousLinearMap.funLike.coe (ComplexHardyQuotient.dualMap f)       (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.quotientMap g))     (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun t => instHMul.hMul (f.val.val.cast t) (g.val.cast t))",
+      "ComplexHardyQuotient.dualMap_surjective_with_bound": "∀ (Λ : StrongDual Complex ComplexHardyQuotient.HardyQuotient),   Exists fun f =>     And (Eq (ComplexHardyQuotient.dualMap f) Λ)       (Real.instLE.le (ComplexHardyQuotient.HInfty.normedAddCommGroup.norm f) (ContinuousLinearMap.hasOpNorm.norm Λ))",
+      "ComplexHardyQuotient.eq_explicitOpT0_of_isExplicitOpT0": "∀ {T₀ : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.HardyQuotient (EuclideanSpace Complex (Fin 2))},   ComplexHardyQuotient.IsExplicitOpT0 T₀ → Eq T₀ ComplexHardyQuotient.explicitOpT0",
+      "ComplexHardyQuotient.eq_zero_of_fourierCoeff_eq_zero": "∀ {g : ComplexHardyQuotient.L1Circle}, (∀ (n : Int), Eq (fourierCoeff g.val.cast n) 0) → Eq g 0",
+      "ComplexHardyQuotient.exists_ball_rank_ge_two": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace Complex F]   (T : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.HardyQuotient F),   Cardinal.instLE.le 2 (Module.rank Complex (Subtype fun x => SetLike.instMembership.mem T.range x)) →     Exists fun r =>       And (GT.gt r 0)         (∀ (S : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.HardyQuotient F),           Real.instLT.lt (ContinuousLinearMap.hasOpNorm.norm (instHSub.hSub S T)) r →             Cardinal.instLE.le 2 (Module.rank Complex (Subtype fun x => SetLike.instMembership.mem S.range x)))",
+      "ComplexHardyQuotient.exists_minimal_L1_rep": "∀ (x : ComplexHardyQuotient.HardyQuotient),   Exists fun g =>     And (Eq (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.quotientMap g) x)       (Eq (MeasureTheory.Lp.instNorm.norm g)         ((Submodule.Quotient.seminormedAddCommGroup ComplexHardyQuotient.H1Zero).norm x))",
+      "ComplexHardyQuotient.exists_poly_approx_H1Zero": "∀ {h : ComplexHardyQuotient.L1Circle},   SetLike.instMembership.mem ComplexHardyQuotient.H1Zero h →     ∀ {ε : Real},       Real.instLT.lt 0 ε →         Exists fun p =>           And (Eq (Polynomial.eval 0 p) 0)             (And (∀ (z : Complex), Eq (Complex.instNorm.norm z) 1 → Ne (Polynomial.eval z p) 0)               (Real.instLT.lt                 (MeasureTheory.Lp.instNorm.norm                   (instHSub.hSub h                     (ContinuousLinearMap.funLike.coe (ContinuousMap.toLp 1 ComplexHardyQuotient.circleMeasure Complex)                       { toFun := fun t => Polynomial.eval (ContinuousMap.instFunLike.coe (fourier 1) t) p,                         continuous_toFun := ⋯ })))                 ε))",
+      "ComplexHardyQuotient.exists_two_linIndep_of_two_le_rank": "∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Complex V],   Cardinal.instLE.le 2 (Module.rank Complex V) →     Exists fun y₁ =>       Exists fun y₂ =>         ∀ (a b : Complex), Eq (instHAdd.hAdd (instHSMul.hSMul a y₁) (instHSMul.hSMul b y₂)) 0 → And (Eq a 0) (Eq b 0)",
+      "ComplexHardyQuotient.exp_mem_analyticC": "∀ {f : ContinuousMap ComplexHardyQuotient.CircleT Complex},   Set.instMembership.mem ComplexHardyQuotient.AnalyticC f →     Set.instMembership.mem ComplexHardyQuotient.AnalyticC       { toFun := fun t => Complex.exp (ContinuousMap.instFunLike.coe f t), continuous_toFun := ⋯ }",
+      "ComplexHardyQuotient.exp_sub_one_mem_H1Zero": "∀ {P : ContinuousMap ComplexHardyQuotient.CircleT Complex},   (∀ (n : Int), Int.instLEInt.le n 0 → Eq (fourierCoeff (ContinuousMap.instFunLike.coe P) n) 0) →     SetLike.instMembership.mem ComplexHardyQuotient.H1Zero       (ContinuousLinearMap.funLike.coe (ContinuousMap.toLp 1 ComplexHardyQuotient.circleMeasure Complex)         { toFun := fun t => instHSub.hSub 1 (Complex.exp (ContinuousMap.instFunLike.coe P t)), continuous_toFun := ⋯ })",
+      "ComplexHardyQuotient.factor_multiset_no_unit_roots": "∀ (s : Multiset Complex),   (∀ (r : Complex), Multiset.instMembership.mem s r → Ne (Complex.instNorm.norm r) 1) →     Exists fun B =>       Exists fun V =>         And (Set.instMembership.mem ComplexHardyQuotient.AnalyticC B)           (And (Set.instMembership.mem ComplexHardyQuotient.AnalyticC V)             (And               (∀ (t : ComplexHardyQuotient.CircleT), Eq (Complex.instNorm.norm (ContinuousMap.instFunLike.coe B t)) 1)               (∀ (t : ComplexHardyQuotient.CircleT),                 Eq                   (instHMul.hMul (ContinuousMap.instFunLike.coe B t)                     (instHMul.hMul (ContinuousMap.instFunLike.coe V t) (ContinuousMap.instFunLike.coe V t)))                   (Multiset.map (fun r => instHSub.hSub (ContinuousMap.instFunLike.coe (fourier 1) t) r) s).prod)))",
+      "ComplexHardyQuotient.factor_poly_no_unit_roots": "∀ (p : Polynomial Complex),   Eq (Polynomial.eval 0 p) 0 →     (∀ (z : Complex), Eq (Complex.instNorm.norm z) 1 → Ne (Polynomial.eval z p) 0) →       Exists fun U =>         Exists fun V =>           And             (∀ (t : ComplexHardyQuotient.CircleT),               Eq (instHMul.hMul (ContinuousMap.instFunLike.coe U t) (ContinuousMap.instFunLike.coe V t))                 (Polynomial.eval (ContinuousMap.instFunLike.coe (fourier 1) t) p))             (And               (∀ (t : ComplexHardyQuotient.CircleT),                 Eq (Complex.instNorm.norm (ContinuousMap.instFunLike.coe U t))                   (Complex.instNorm.norm (ContinuousMap.instFunLike.coe V t)))               (And (∀ (n : Int), Int.instLEInt.le n 0 → Eq (fourierCoeff (ContinuousMap.instFunLike.coe U) n) 0)                 (∀ (n : Int), Int.instLTInt.lt n 0 → Eq (fourierCoeff (ContinuousMap.instFunLike.coe V) n) 0)))",
+      "ComplexHardyQuotient.fejerKernel_apply": "∀ (N : Nat) (t : ComplexHardyQuotient.CircleT),   Eq (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerKernel N) t)     ((Finset.Ioo (Int.instNegInt.neg N.cast) N.cast).sum fun k =>       instHMul.hMul (ComplexHardyQuotient.fejerWeight N k) (ContinuousMap.instFunLike.coe (fourier k) t))",
+      "ComplexHardyQuotient.fejerKernel_eq_norm_sq": "∀ {N : Nat},   instLTNat.lt 0 N →     ∀ (t : ComplexHardyQuotient.CircleT),       Eq (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerKernel N) t)         (Complex.ofReal           (instHDiv.hDiv             (instHPow.hPow               (Complex.instNorm.norm ((Finset.range N).sum fun j => ContinuousMap.instFunLike.coe (fourier j.cast) t))               2)             N.cast))",
+      "ComplexHardyQuotient.fejerKernel_nonneg": "∀ {N : Nat},   instLTNat.lt 0 N →     ∀ (t : ComplexHardyQuotient.CircleT),       And (Real.instLE.le 0 (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerKernel N) t).re)         (Eq (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerKernel N) t).im 0)",
+      "ComplexHardyQuotient.fejerMeanLp_add": "∀ (N : Nat) (f g : ComplexHardyQuotient.L1Circle),   Eq (ComplexHardyQuotient.fejerMeanLp N (instHAdd.hAdd f g))     (instHAdd.hAdd (ComplexHardyQuotient.fejerMeanLp N f) (ComplexHardyQuotient.fejerMeanLp N g))",
+      "ComplexHardyQuotient.fejerMeanLp_mem_H1Zero": "∀ {h : ComplexHardyQuotient.L1Circle},   SetLike.instMembership.mem ComplexHardyQuotient.H1Zero h →     ∀ (N : Nat), SetLike.instMembership.mem ComplexHardyQuotient.H1Zero (ComplexHardyQuotient.fejerMeanLp N h)",
+      "ComplexHardyQuotient.fejerMeanLp_smul": "∀ (N : Nat) (c : Complex) (f : ComplexHardyQuotient.L1Circle),   Eq (ComplexHardyQuotient.fejerMeanLp N (instHSMul.hSMul c f))     (instHSMul.hSMul c (ComplexHardyQuotient.fejerMeanLp N f))",
+      "ComplexHardyQuotient.fejerMeanLp_sub": "∀ (N : Nat) (f g : ComplexHardyQuotient.L1Circle),   Eq (ComplexHardyQuotient.fejerMeanLp N (instHSub.hSub f g))     (instHSub.hSub (ComplexHardyQuotient.fejerMeanLp N f) (ComplexHardyQuotient.fejerMeanLp N g))",
+      "ComplexHardyQuotient.fejerMean_apply": "∀ (N : Nat) (g : ComplexHardyQuotient.L1Circle) (t : ComplexHardyQuotient.CircleT),   Eq (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerMean N g) t)     ((Finset.Ioo (Int.instNegInt.neg N.cast) N.cast).sum fun k =>       instHMul.hMul (instHMul.hMul (ComplexHardyQuotient.fejerWeight N k) (fourierCoeff g.val.cast k))         (ContinuousMap.instFunLike.coe (fourier k) t))",
+      "ComplexHardyQuotient.fejerMean_eq_integral": "∀ (N : Nat) (g : ComplexHardyQuotient.L1Circle) (t : ComplexHardyQuotient.CircleT),   Eq (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerMean N g) t)     (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun s =>       instHMul.hMul (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerKernel N) (instHSub.hSub t s))         (g.val.cast s))",
+      "ComplexHardyQuotient.fejerMean_fourierLp1": "∀ (N : Nat) (m : Int),   Eq (ComplexHardyQuotient.fejerMean N (ComplexHardyQuotient.fourierLp1 1 m))     (instHSMul.hSMul (ComplexHardyQuotient.fejerWeight N m) (fourier m))",
+      "ComplexHardyQuotient.fourierCoeffCLM_apply": "∀ (n : Int) (g : ComplexHardyQuotient.L1Circle),   Eq (ContinuousLinearMap.funLike.coe (ComplexHardyQuotient.fourierCoeffCLM n) g) (fourierCoeff g.val.cast n)",
+      "ComplexHardyQuotient.fourierCoeff_eq_CLM_toLp": "∀ (f : ContinuousMap ComplexHardyQuotient.CircleT Complex) (n : Int),   Eq (fourierCoeff (ContinuousMap.instFunLike.coe f) n)     (ContinuousLinearMap.funLike.coe (ComplexHardyQuotient.fourierCoeffCLM n)       (ContinuousLinearMap.funLike.coe (ContinuousMap.toLp 1 ComplexHardyQuotient.circleMeasure Complex) f))",
+      "ComplexHardyQuotient.fourierCoeff_fourierLp1": "∀ (p : ENNReal) [inst : Fact (ENNReal.instLE.le 1 p)] (m n : Int),   Eq (fourierCoeff (ComplexHardyQuotient.fourierLp1 p m).val.cast n) (ite (Eq m n) 1 0)",
+      "ComplexHardyQuotient.fourierCoeff_fourier_one": "∀ (m n : Int), Eq (fourierCoeff (ContinuousMap.instFunLike.coe (fourier m)) n) (ite (Eq m n) 1 0)",
+      "ComplexHardyQuotient.fourierCoeff_mul_L2": "∀ (U V : Subtype fun x => SetLike.instMembership.mem (MeasureTheory.Lp Complex 2 ComplexHardyQuotient.circleMeasure) x),   (∀ (n : Int), Int.instLEInt.le n 0 → Eq (fourierCoeff U.val.cast n) 0) →     (∀ (n : Int), Int.instLTInt.lt n 0 → Eq (fourierCoeff V.val.cast n) 0) →       Exists fun h =>         And           ((MeasureTheory.ae ComplexHardyQuotient.circleMeasure).EventuallyEq h.val.cast fun t =>             instHMul.hMul (U.val.cast t) (V.val.cast t))           (And (SetLike.instMembership.mem ComplexHardyQuotient.H1Zero h)             (∀ (m : Int),               Int.instLTInt.lt 0 m →                 Eq (fourierCoeff h.val.cast m)                   ((Finset.Ico 0 m).sum fun k =>                     instHMul.hMul (fourierCoeff U.val.cast (instHSub.hSub m k)) (fourierCoeff V.val.cast k))))",
+      "ComplexHardyQuotient.fourierCoeff_smul_C": "∀ (c : Complex) (f : ContinuousMap ComplexHardyQuotient.CircleT Complex) (n : Int),   Eq (fourierCoeff (ContinuousMap.instFunLike.coe (instHSMul.hSMul c f)) n)     (instHMul.hMul c (fourierCoeff (ContinuousMap.instFunLike.coe f) n))",
+      "ComplexHardyQuotient.fourierCoeff_sum_C": "∀ {ι : Type u_1} (s : Finset ι) (F : ι → ContinuousMap ComplexHardyQuotient.CircleT Complex) (n : Int),   Eq (fourierCoeff (ContinuousMap.instFunLike.coe (s.sum fun i => F i)) n)     (s.sum fun i => fourierCoeff (ContinuousMap.instFunLike.coe (F i)) n)",
+      "ComplexHardyQuotient.fourierCoeff_zero_of_all_le_zero_mul": "∀ {P : ContinuousMap ComplexHardyQuotient.CircleT Complex},   (∀ (n : Int), Int.instLEInt.le n 0 → Eq (fourierCoeff (ContinuousMap.instFunLike.coe P) n) 0) →     ∀ (k : Nat) (n : Int),       Int.instLEInt.le n 0 → Eq (fourierCoeff (ContinuousMap.instFunLike.coe (instHPow.hPow P (instHAdd.hAdd k 1))) n) 0",
+      "ComplexHardyQuotient.fourierLp1_coeFn": "∀ (p : ENNReal) [inst : Fact (ENNReal.instLE.le 1 p)] (n : Int),   (MeasureTheory.ae ComplexHardyQuotient.circleMeasure).EventuallyEq (ComplexHardyQuotient.fourierLp1 p n).val.cast     (ContinuousMap.instFunLike.coe (fourier n))",
+      "ComplexHardyQuotient.fourierLp1_mem_H1Zero": "∀ {n : Int},   Int.instLTInt.lt 0 n → SetLike.instMembership.mem ComplexHardyQuotient.H1Zero (ComplexHardyQuotient.fourierLp1 1 n)",
+      "ComplexHardyQuotient.fourierLp1_mem_HInfty": "∀ {n : Int},   Int.instLEInt.le 0 n →     SetLike.instMembership.mem ComplexHardyQuotient.HInfty (ComplexHardyQuotient.fourierLp1 ENNReal.instTop.top n)",
+      "ComplexHardyQuotient.fourier_mem_analyticC": "∀ {m : Int}, Int.instLEInt.le 0 m → Set.instMembership.mem ComplexHardyQuotient.AnalyticC (fourier m)",
+      "ComplexHardyQuotient.fourier_one_mul": "∀ (m n : Int) (t : ComplexHardyQuotient.CircleT),   Eq (instHMul.hMul (ContinuousMap.instFunLike.coe (fourier m) t) (ContinuousMap.instFunLike.coe (fourier n) t))     (ContinuousMap.instFunLike.coe (fourier (instHAdd.hAdd m n)) t)",
+      "ComplexHardyQuotient.fourier_one_neg": "∀ (n : Int) (t : ComplexHardyQuotient.CircleT),   Eq (ContinuousMap.instFunLike.coe (fourier (Int.instNegInt.neg n)) t)     (StarRing.toStarAddMonoid.star (ContinuousMap.instFunLike.coe (fourier n) t))",
+      "ComplexHardyQuotient.fourier_one_sub": "∀ (n : Int) (t s : ComplexHardyQuotient.CircleT),   Eq (ContinuousMap.instFunLike.coe (fourier n) (instHSub.hSub t s))     (instHMul.hMul (ContinuousMap.instFunLike.coe (fourier n) t)       (ContinuousMap.instFunLike.coe (fourier (Int.instNegInt.neg n)) s))",
+      "ComplexHardyQuotient.fourier_one_zero": "∀ (t : ComplexHardyQuotient.CircleT), Eq (ContinuousMap.instFunLike.coe (fourier 0) t) 1",
+      "ComplexHardyQuotient.funcA_quotientMap": "∀ (g : ComplexHardyQuotient.L1Circle),   Eq     (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.funcA       (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.quotientMap g))     (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun t => g.val.cast t)",
+      "ComplexHardyQuotient.funcA_vecU": "Eq (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.funcA ComplexHardyQuotient.vecU) 1",
+      "ComplexHardyQuotient.funcA_vecV": "Eq (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.funcA ComplexHardyQuotient.vecV) 0",
+      "ComplexHardyQuotient.funcB_quotientMap": "∀ (g : ComplexHardyQuotient.L1Circle),   Eq     (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.funcB       (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.quotientMap g))     (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun t =>       instHMul.hMul (ContinuousMap.instFunLike.coe (fourier 1) t) (g.val.cast t))",
+      "ComplexHardyQuotient.funcB_vecU": "Eq (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.funcB ComplexHardyQuotient.vecU) 0",
+      "ComplexHardyQuotient.funcB_vecV": "Eq (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.funcB ComplexHardyQuotient.vecV) 1",
+      "ComplexHardyQuotient.hardyQuotientCompleteSpace": "CompleteSpace ComplexHardyQuotient.HardyQuotient",
+      "ComplexHardyQuotient.hardyQuotientNontrivial": "Nontrivial ComplexHardyQuotient.HardyQuotient",
+      "ComplexHardyQuotient.integrable_LInfty_mul_L1": "∀ (f : ComplexHardyQuotient.LInftyCircle) (g : ComplexHardyQuotient.L1Circle),   MeasureTheory.Integrable (fun t => instHMul.hMul (f.val.cast t) (g.val.cast t)) ComplexHardyQuotient.circleMeasure",
+      "ComplexHardyQuotient.integral_fejerKernel": "∀ {N : Nat},   instLTNat.lt 0 N →     Eq       (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun t =>         ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerKernel N) t)       1",
+      "ComplexHardyQuotient.integral_norm_fejerKernel": "∀ {N : Nat},   instLTNat.lt 0 N →     Eq       (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun t =>         Complex.instNorm.norm (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerKernel N) t))       1",
+      "ComplexHardyQuotient.isClosed_H1Zero": "IsClosed (Submodule.setLike.coe ComplexHardyQuotient.H1Zero)",
+      "ComplexHardyQuotient.isClosed_analyticC": "IsClosed ComplexHardyQuotient.AnalyticC",
+      "ComplexHardyQuotient.isExplicitOpT0_explicitOpT0": "ComplexHardyQuotient.IsExplicitOpT0 ComplexHardyQuotient.explicitOpT0",
+      "ComplexHardyQuotient.liftToQuotient_quotientMap": "∀ (φ : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.L1Circle Complex)   (hvan :     ∀ (h : ComplexHardyQuotient.L1Circle),       SetLike.instMembership.mem ComplexHardyQuotient.H1Zero h → Eq (ContinuousLinearMap.funLike.coe φ h) 0)   (g : ComplexHardyQuotient.L1Circle),   Eq     (ContinuousLinearMap.funLike.coe (ComplexHardyQuotient.liftToQuotient φ hvan)       (ContinuousLinearMap.funLike.coe ComplexHardyQuotient.quotientMap g))     (ContinuousLinearMap.funLike.coe φ g)",
+      "ComplexHardyQuotient.mul_mem_analyticC": "∀ {f g : ContinuousMap ComplexHardyQuotient.CircleT Complex},   Set.instMembership.mem ComplexHardyQuotient.AnalyticC f →     Set.instMembership.mem ComplexHardyQuotient.AnalyticC g →       Set.instMembership.mem ComplexHardyQuotient.AnalyticC (instHMul.hMul f g)",
+      "ComplexHardyQuotient.norm_blaschkeFactor": "∀ (α : Complex) (hα : Real.instLT.lt (Complex.instNorm.norm α) 1) (t : ComplexHardyQuotient.CircleT),   Eq (Complex.instNorm.norm (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.blaschkeFactor α hα) t)) 1",
+      "ComplexHardyQuotient.norm_dualMap": "∀ (f : Subtype fun x => SetLike.instMembership.mem ComplexHardyQuotient.HInfty x),   Eq (ContinuousLinearMap.hasOpNorm.norm (ComplexHardyQuotient.dualMap f))     (ComplexHardyQuotient.HInfty.normedAddCommGroup.norm f)",
+      "ComplexHardyQuotient.norm_dualMap_le": "∀ (f : Subtype fun x => SetLike.instMembership.mem ComplexHardyQuotient.HInfty x),   Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm (ComplexHardyQuotient.dualMap f))     (ComplexHardyQuotient.HInfty.normedAddCommGroup.norm f)",
+      "ComplexHardyQuotient.norm_fejerKernel_eq_re": "∀ {N : Nat},   instLTNat.lt 0 N →     ∀ (t : ComplexHardyQuotient.CircleT),       Eq (Complex.instNorm.norm (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerKernel N) t))         (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.fejerKernel N) t).re",
+      "ComplexHardyQuotient.norm_fejerMeanLp_le": "∀ {N : Nat},   instLTNat.lt 0 N →     ∀ (g : ComplexHardyQuotient.L1Circle),       Real.instLE.le (MeasureTheory.Lp.instNorm.norm (ComplexHardyQuotient.fejerMeanLp N g))         (MeasureTheory.Lp.instNorm.norm g)",
+      "ComplexHardyQuotient.norm_fejerMean_le_sup": "∀ {N : Nat},   instLTNat.lt 0 N →     ∀ (f : ContinuousMap ComplexHardyQuotient.CircleT Complex) (t : ComplexHardyQuotient.CircleT),       Real.instLE.le         (Complex.instNorm.norm           (ContinuousMap.instFunLike.coe             (ComplexHardyQuotient.fejerMean N               (ContinuousLinearMap.funLike.coe (ContinuousMap.toLp 1 ComplexHardyQuotient.circleMeasure Complex) f))             t))         (ContinuousMap.instNorm.norm f)",
+      "ComplexHardyQuotient.norm_fourierCoeffCLM_le": "∀ (n : Int), Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm (ComplexHardyQuotient.fourierCoeffCLM n)) 1",
+      "ComplexHardyQuotient.norm_fourierCoeff_le_L1": "∀ (g : ComplexHardyQuotient.L1Circle) (n : Int),   Real.instLE.le (Complex.instNorm.norm (fourierCoeff g.val.cast n)) (MeasureTheory.Lp.instNorm.norm g)",
+      "ComplexHardyQuotient.norm_fourierCoeff_sub_le_C": "∀ (f g : ContinuousMap ComplexHardyQuotient.CircleT Complex) (n : Int),   Real.instLE.le     (Complex.instNorm.norm       (instHSub.hSub (fourierCoeff (ContinuousMap.instFunLike.coe f) n)         (fourierCoeff (ContinuousMap.instFunLike.coe g) n)))     (ContinuousMap.instNorm.norm (instHSub.hSub f g))",
+      "ComplexHardyQuotient.norm_fourierLp1": "∀ (p : ENNReal) [inst : Fact (ENNReal.instLE.le 1 p)] (n : Int),   Eq (MeasureTheory.Lp.instNorm.norm (ComplexHardyQuotient.fourierLp1 p n)) 1",
+      "ComplexHardyQuotient.norm_fourier_one": "∀ (n : Int) (t : ComplexHardyQuotient.CircleT),   Eq (Complex.instNorm.norm (ContinuousMap.instFunLike.coe (fourier n) t)) 1",
+      "ComplexHardyQuotient.norm_funcA": "Eq (ContinuousLinearMap.hasOpNorm.norm ComplexHardyQuotient.funcA) 1",
+      "ComplexHardyQuotient.norm_funcA_le": "Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm ComplexHardyQuotient.funcA) 1",
+      "ComplexHardyQuotient.norm_funcB": "Eq (ContinuousLinearMap.hasOpNorm.norm ComplexHardyQuotient.funcB) 1",
+      "ComplexHardyQuotient.norm_funcB_le": "Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm ComplexHardyQuotient.funcB) 1",
+      "ComplexHardyQuotient.norm_integral_LInfty_mul_L1_le": "∀ (f : ComplexHardyQuotient.LInftyCircle) (g : ComplexHardyQuotient.L1Circle),   Real.instLE.le     (Complex.instNorm.norm       (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun t => instHMul.hMul (f.val.cast t) (g.val.cast t)))     (instHMul.hMul (MeasureTheory.Lp.instNorm.norm f) (MeasureTheory.Lp.instNorm.norm g))",
+      "ComplexHardyQuotient.norm_liftToQuotient_le": "∀ (φ : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.L1Circle Complex)   (hvan :     ∀ (h : ComplexHardyQuotient.L1Circle),       SetLike.instMembership.mem ComplexHardyQuotient.H1Zero h → Eq (ContinuousLinearMap.funLike.coe φ h) 0),   Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm (ComplexHardyQuotient.liftToQuotient φ hvan))     (ContinuousLinearMap.hasOpNorm.norm φ)",
+      "ComplexHardyQuotient.norm_pairL1_le": "∀ (f : ComplexHardyQuotient.LInftyCircle),   Real.instLE.le (ContinuousLinearMap.hasOpNorm.norm (ComplexHardyQuotient.pairL1 f)) (MeasureTheory.Lp.instNorm.norm f)",
+      "ComplexHardyQuotient.norm_smul_clm": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace Complex F] (c : Complex)   (T : ContinuousLinearMap (RingHom.id Complex) ComplexHardyQuotient.HardyQuotient F),   Eq (ContinuousLinearMap.hasOpNorm.norm (instHSMul.hSMul c T))     (instHMul.hMul (Complex.instNorm.norm c) (ContinuousLinearMap.hasOpNorm.norm T))",
+      "ComplexHardyQuotient.norm_vecU": "Eq ((Submodule.Quotient.seminormedAddCommGroup ComplexHardyQuotient.H1Zero).norm ComplexHardyQuotient.vecU) 1",
+      "ComplexHardyQuotient.norm_vecV": "Eq ((Submodule.Quotient.seminormedAddCommGroup ComplexHardyQuotient.H1Zero).norm ComplexHardyQuotient.vecV) 1",
+      "ComplexHardyQuotient.one_mem_analyticC": "Set.instMembership.mem ComplexHardyQuotient.AnalyticC 1",
+      "ComplexHardyQuotient.pairL1_apply": "∀ (f : ComplexHardyQuotient.LInftyCircle) (g : ComplexHardyQuotient.L1Circle),   Eq (ContinuousLinearMap.funLike.coe (ComplexHardyQuotient.pairL1 f) g)     (MeasureTheory.integral ComplexHardyQuotient.circleMeasure fun t => instHMul.hMul (f.val.cast t) (g.val.cast t))",
+      "ComplexHardyQuotient.pairL1_eq_zero_of_mem_H1Zero": "∀ (f : Subtype fun x => SetLike.instMembership.mem ComplexHardyQuotient.HInfty x) {h : ComplexHardyQuotient.L1Circle},   SetLike.instMembership.mem ComplexHardyQuotient.H1Zero h →     Eq (ContinuousLinearMap.funLike.coe (ComplexHardyQuotient.pairL1 f.val) h) 0",
+      "ComplexHardyQuotient.pairL1_fourierLp1": "∀ (f : ComplexHardyQuotient.LInftyCircle) (n : Int),   Eq (ContinuousLinearMap.funLike.coe (ComplexHardyQuotient.pairL1 f) (ComplexHardyQuotient.fourierLp1 1 n))     (fourierCoeff f.val.cast (Int.instNegInt.neg n))",
+      "ComplexHardyQuotient.pow_mem_analyticC": "∀ {f : ContinuousMap ComplexHardyQuotient.CircleT Complex},   Set.instMembership.mem ComplexHardyQuotient.AnalyticC f →     ∀ (k : Nat), Set.instMembership.mem ComplexHardyQuotient.AnalyticC (instHPow.hPow f k)",
+      "ComplexHardyQuotient.rank_span_singleton_complex": "∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Complex V] {y : V},   Ne y 0 →     Eq       (Module.rank Complex         (Subtype fun x => SetLike.instMembership.mem (Submodule.span Complex (Set.instSingletonSet.singleton y)) x))       1",
+      "ComplexHardyQuotient.real_exp_sub_le_mul": "∀ {a b M : Real},   Real.instLE.le a b →     Real.instLE.le b M →       Real.instLE.le (instHSub.hSub (Real.exp b) (Real.exp a)) (instHMul.hMul (Real.exp M) (instHSub.hSub b a))",
+      "ComplexHardyQuotient.smul_mem_analyticC": "∀ (c : Complex) {f : ContinuousMap ComplexHardyQuotient.CircleT Complex},   Set.instMembership.mem ComplexHardyQuotient.AnalyticC f →     Set.instMembership.mem ComplexHardyQuotient.AnalyticC (instHSMul.hSMul c f)",
+      "ComplexHardyQuotient.sqrtFactor_mem_analyticC": "∀ (w : Complex) (hw : Real.instLT.lt (Complex.instNorm.norm w) 1),   Set.instMembership.mem ComplexHardyQuotient.AnalyticC (ComplexHardyQuotient.sqrtFactor w hw)",
+      "ComplexHardyQuotient.sqrtFactor_sq": "∀ (w : Complex) (hw : Real.instLT.lt (Complex.instNorm.norm w) 1) (t : ComplexHardyQuotient.CircleT),   Eq     (instHMul.hMul (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.sqrtFactor w hw) t)       (ContinuousMap.instFunLike.coe (ComplexHardyQuotient.sqrtFactor w hw) t))     (instHSub.hSub 1 (instHMul.hMul w (ContinuousMap.instFunLike.coe (fourier 1) t)))",
+      "ComplexHardyQuotient.strictConvexSpace_piLp": "∀ (n : Nat) (p : ENNReal) [inst : Fact (ENNReal.instLE.le 1 p)],   ENNReal.instPartialOrder.lt 1 p →     ENNReal.instPartialOrder.lt p ENNReal.instTop.top → StrictConvexSpace Real (PiLp p fun x => Complex)",
+      "ComplexHardyQuotient.sub_mem_analyticC": "∀ {f g : ContinuousMap ComplexHardyQuotient.CircleT Complex},   Set.instMembership.mem ComplexHardyQuotient.AnalyticC f →     Set.instMembership.mem ComplexHardyQuotient.AnalyticC g →       Set.instMembership.mem ComplexHardyQuotient.AnalyticC (instHSub.hSub f g)",
+      "ComplexHardyQuotient.sum_mem_analyticC": "∀ {ι : Type u_1} (s : Finset ι) (F : ι → ContinuousMap ComplexHardyQuotient.CircleT Complex),   (∀ (i : ι), SetLike.instMembership.mem s i → Set.instMembership.mem ComplexHardyQuotient.AnalyticC (F i)) →     Set.instMembership.mem ComplexHardyQuotient.AnalyticC (s.sum fun i => F i)",
+      "ComplexHardyQuotient.tendsto_fejerMeanLp": "∀ (g : ComplexHardyQuotient.L1Circle),   Filter.Tendsto (fun N => ComplexHardyQuotient.fejerMeanLp N g) Filter.atTop (nhds g)",
+      "ComplexHardyQuotient.tendsto_fejerMeanLp_fourierLp1": "∀ (m : Int),   Filter.Tendsto (fun N => ComplexHardyQuotient.fejerMeanLp N (ComplexHardyQuotient.fourierLp1 1 m)) Filter.atTop     (nhds (ComplexHardyQuotient.fourierLp1 1 m))",
+      "ComplexHardyQuotient.tendsto_fejerWeight": "∀ (m : Int), Filter.Tendsto (fun N => ComplexHardyQuotient.fejerWeight N m) Filter.atTop (nhds 1)",
+      "ComplexHardyQuotient.tsum_mem_analyticC": "∀ {F : Nat → ContinuousMap ComplexHardyQuotient.CircleT Complex},   (∀ (k : Nat), Set.instMembership.mem ComplexHardyQuotient.AnalyticC (F k)) →     (Summable fun k => ContinuousMap.instNorm.norm (F k)) →       Set.instMembership.mem ComplexHardyQuotient.AnalyticC (tsum fun k => F k)",
+      "ComplexHardyQuotient.two_le_rank_of_two_linIndep": "∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Module Complex V] {y₁ y₂ : V},   (∀ (a b : Complex), Eq (instHAdd.hAdd (instHSMul.hSMul a y₁) (instHSMul.hSMul b y₂)) 0 → And (Eq a 0) (Eq b 0)) →     Cardinal.instLE.le 2 (Module.rank Complex V)",
+      "ComplexHardyQuotient.vecU_ne_zero": "Ne ComplexHardyQuotient.vecU 0",
+      "ComplexHardyQuotient.zero_mem_analyticC": "Set.instMembership.mem ComplexHardyQuotient.AnalyticC 0"
+    },
+    "verify_axiom_queries_count": 115,
+    "trusted_definition_surface": [
+      "ComplexHardyQuotient.AnalyticC (ComplexHardyQuotient.L1Attainment)",
+      "ComplexHardyQuotient.AnalyticC._proof_1 (ComplexHardyQuotient.L1Attainment)",
+      "ComplexHardyQuotient.AttainsNorm (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.CircleT (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.H1Zero (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.H1Zero._proof_1 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.HInfty (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.HInfty._proof_1 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.HardyQuotient (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.HasPropertyB (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.HasPropertyB._proof_1 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.IsExplicitOpT0 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.IsExplicitOpT0._proof_1 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.L1Circle (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.L1Circle._proof_1 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.L1Supported (ComplexHardyQuotient.Theorem1)",
+      "ComplexHardyQuotient.L1Supported._proof_1 (ComplexHardyQuotient.Theorem1)",
+      "ComplexHardyQuotient.L1Supported._proof_2 (ComplexHardyQuotient.Theorem1)",
+      "ComplexHardyQuotient.L1Supported._proof_3 (ComplexHardyQuotient.Theorem1)",
+      "ComplexHardyQuotient.L1Supported._proof_4 (ComplexHardyQuotient.Theorem1)",
+      "ComplexHardyQuotient.L1Supported._proof_5 (ComplexHardyQuotient.Theorem1)",
+      "ComplexHardyQuotient.L1Supported._proof_6 (ComplexHardyQuotient.Theorem1)",
+      "ComplexHardyQuotient.L1Supported._proof_7 (ComplexHardyQuotient.Theorem1)",
+      "ComplexHardyQuotient.L1Supported._proof_8 (ComplexHardyQuotient.Theorem1)",
+      "ComplexHardyQuotient.LInftyCircle (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.NA (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.blaschkeFactor (ComplexHardyQuotient.L1Attainment)",
+      "ComplexHardyQuotient.blaschkeFactor._proof_2 (ComplexHardyQuotient.L1Attainment)",
+      "ComplexHardyQuotient.circleMeasure (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.circleMeasure._proof_1 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.dualIsometryHInfty (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualIsometryHInfty._proof_1 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualIsometryHInfty._proof_2 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualIsometryHInfty._proof_3 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualIsometryHInfty._proof_4 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualIsometryHInfty._proof_5 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualIsometryHInfty._proof_6 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualIsometryHInfty._proof_7 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualIsometryHInfty._proof_8 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMap (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMap._proof_1 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMap._proof_2 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMap._proof_3 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMapLM (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMapLM._proof_1 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMapLM._proof_2 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMapLM._proof_3 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMapLM._proof_4 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.dualMapLM._proof_5 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.explicitOpT0 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.explicitOpT0._proof_1 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.explicitOpT0._proof_2 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.explicitOpT0._proof_3 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.explicitOpT0._proof_4 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerKernel (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerKernel._proof_1 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerKernel._proof_2 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMean (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMeanLp (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMeanLp._proof_1 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMeanLp._proof_2 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMeanLp._proof_3 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMeanLp._proof_4 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMeanLp._proof_5 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMeanLp._proof_6 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMeanLp._proof_7 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerMeanLp._proof_8 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fejerWeight (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fourierCoeffCLM (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fourierCoeffCLM._proof_1 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fourierCoeffCLM._proof_2 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fourierCoeffCLM._proof_3 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fourierCoeffCLM._proof_4 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fourierLp1 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fourierLp1._proof_1 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.fourierSubmodule (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.fourierSubmodule._proof_1 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.fourierSubmodule._proof_2 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.fourierSubmodule._proof_3 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.fourierSubmodule._proof_4 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.fourierSubmodule._proof_5 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.fourierSubmodule._proof_6 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.fourierSubmodule._proof_7 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.fourierSubmodule._proof_8 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.fourierSubmodule._proof_9 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.funcA (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.funcA._proof_1 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.funcB (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.funcB._proof_3 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.liftToQuotient (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.liftToQuotient._proof_1 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.liftToQuotient._proof_2 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.liftToQuotient._proof_3 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.liftToQuotient._proof_4 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.liftToQuotient._proof_5 (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.pairL1 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.pairL1._proof_1 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.pairL1._proof_2 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.pairL1._proof_3 (ComplexHardyQuotient.Dual)",
+      "ComplexHardyQuotient.quotientMap (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.quotientMap._proof_1 (ComplexHardyQuotient.Defs)",
+      "ComplexHardyQuotient.sqrtFactor (ComplexHardyQuotient.L1Attainment)",
+      "ComplexHardyQuotient.sqrtFactor._proof_2 (ComplexHardyQuotient.L1Attainment)",
+      "ComplexHardyQuotient.sqrtFactor._proof_3 (ComplexHardyQuotient.L1Attainment)",
+      "ComplexHardyQuotient.vecU (ComplexHardyQuotient.Fejer)",
+      "ComplexHardyQuotient.vecV (ComplexHardyQuotient.Fejer)"
+    ],
+    "custom_definition_count": 106,
+    "spec_comparator_checked": 24,
+    "spec_comparator_theorems_checked": 11,
+    "spec_comparator_definitions_checked": 13,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "statements": {
+      "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0": "IsClosed ↑ComplexHardyQuotient.H1Zero ∧ (∃ (Φ : ↥ComplexHardyQuotient.HInfty ≃ₗᵢ[ℂ] StrongDual ℂ ComplexHardyQuotient.HardyQuotient), ∀ (f : ↥ComplexHardyQuotient.HInfty) (g : ComplexHardyQuotient.L1Circle), (Φ f) (ComplexHardyQuotient.quotientMap g) = ∫ (t : ComplexHardyQuotient.CircleT), ↑↑↑f t * ↑↑g t ∂ComplexHardyQuotient.circleMeasure) ∧ ∃ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)), ComplexHardyQuotient.IsExplicitOpT0 T₀",
+      "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F), ‖T‖ = 1 → ∀ {x : ComplexHardyQuotient.HardyQuotient}, ‖x‖ = 1 → ‖T x‖ = 1 → T x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → Module.rank ℂ ↥(↑T).range = 1",
+      "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F], ∀ T ∈ ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F, Module.rank ℂ ↥(↑T).range ≤ 1",
+      "ComplexHardyQuotient.not_dense_NA_strictConvex": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F], 2 ≤ Module.rank ℂ F → ¬Dense (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)",
+      "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F] (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F), FiniteDimensional ℂ ↥(↑T).range → 2 ≤ Module.rank ℂ ↥(↑T).range → T ∉ closure (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)",
+      "ComplexHardyQuotient.not_hasPropertyB_strictConvex": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F], 2 ≤ Module.rank ℂ F → ¬ComplexHardyQuotient.HasPropertyB F",
+      "ComplexHardyQuotient.not_hasPropertyB_piLp": "∀ (n : ℕ), 2 ≤ n → ∀ (p : ENNReal) [inst : Fact (1 ≤ p)], 1 < p → p < ⊤ → StrictConvexSpace ℝ (PiLp p fun (x : Fin n) => ℂ) ∧ 2 ≤ Module.rank ℂ (PiLp p fun (x : Fin n) => ℂ) ∧ ¬Dense (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient (PiLp p fun (x : Fin n) => ℂ)) ∧ ¬ComplexHardyQuotient.HasPropertyB (PiLp p fun (x : Fin n) => ℂ)",
+      "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo": "StrictConvexSpace ℝ (EuclideanSpace ℂ (Fin 2)) ∧ ¬Dense (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient (EuclideanSpace ℂ (Fin 2))) ∧ ¬ComplexHardyQuotient.HasPropertyB (EuclideanSpace ℂ (Fin 2))",
+      "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F], 2 ≤ Module.rank ℂ F → ∀ (U : Set ↑(Metric.sphere 0 1)), IsOpen U → U.Nonempty → Subtype.val '' U ⊆ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∃ (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F), Module.rank ℂ ↥(↑T).range = 2 ∧ T ∉ closure (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)",
+      "ComplexHardyQuotient.norm_explicitOpT0": "∀ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)), ComplexHardyQuotient.IsExplicitOpT0 T₀ → ‖T₀‖ = √2",
+      "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one": "∀ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)), ComplexHardyQuotient.IsExplicitOpT0 T₀ → Metric.infDist T₀ (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient (EuclideanSpace ℂ (Fin 2))) = 1"
+    },
+    "statement_sha256": {
+      "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0": "9a6a35f1fa40d1f0944681dde4dede324f3fec43a5f3adbb4a179cb9cbcd21b9",
+      "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint": "6332b729354ff0236302720d9ef8a2d9f02af3b133830ed6f538dfd7405869ba",
+      "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex": "d135a24141464557f441fbef50cd8d296b83f48ae6424e59ced04950b7bf71cc",
+      "ComplexHardyQuotient.not_dense_NA_strictConvex": "a0e4d07abb89bd5638c1991e4efd30098d4b779c19d3343d2cfb75896a68af42",
+      "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two": "419bdf4e49baaab0bf6c0829cb9df9c18b18287afec9821321da5f1634a8ad37",
+      "ComplexHardyQuotient.not_hasPropertyB_strictConvex": "4b647fd77698c82daafc2136104d0b9959cf75b9cdc3005cff8a4acdb6d6fa79",
+      "ComplexHardyQuotient.not_hasPropertyB_piLp": "df9314c455b1fa7b695c917738eb4b8a9d48eed382630fa9af8eac61ab543611",
+      "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo": "f9a38d95187188c40f49c1463503ff1b4b395ecf1bcbda7be6a9f65b3e3bd98d",
+      "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints": "b3a2f130c311e93786395836bd5ccadf5cf6d1b1f61413bf6993a7837d045cec",
+      "ComplexHardyQuotient.norm_explicitOpT0": "82354871bd8115183a99a543f9ad2d026b1e78f66f5e1c1641e86a2336425c1f",
+      "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one": "9f8e7b37b834bc9c7b3ef8d90eb7a61c5dc6e3c2dff9e5197b72ac90a9469a6c"
+    },
+    "binders": {
+      "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0": 0,
+      "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint": 10,
+      "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex": 7,
+      "ComplexHardyQuotient.not_dense_NA_strictConvex": 6,
+      "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two": 8,
+      "ComplexHardyQuotient.not_hasPropertyB_strictConvex": 6,
+      "ComplexHardyQuotient.not_hasPropertyB_piLp": 6,
+      "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo": 0,
+      "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints": 9,
+      "ComplexHardyQuotient.norm_explicitOpT0": 2,
+      "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one": 2
+    },
+    "witness_coverage": {
+      "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0": "inapplicable",
+      "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint": "required",
+      "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex": "required",
+      "ComplexHardyQuotient.not_dense_NA_strictConvex": "required",
+      "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two": "required",
+      "ComplexHardyQuotient.not_hasPropertyB_strictConvex": "required",
+      "ComplexHardyQuotient.not_hasPropertyB_piLp": "required",
+      "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo": "inapplicable",
+      "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints": "required",
+      "ComplexHardyQuotient.norm_explicitOpT0": "required",
+      "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one": "required"
+    },
+    "nonvacuity": {
+      "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0": "True",
+      "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint": "∃ (F : Type u_1) (inst : NormedAddCommGroup F) (inst_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F) (_ : ‖T‖ = 1) (x : ComplexHardyQuotient.HardyQuotient) (_ : ‖x‖ = 1) (_ : ‖T x‖ = 1) (_ : T x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1)), True",
+      "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex": "∃ (F : Type u_1) (inst : NormedAddCommGroup F) (inst_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : StrictConvexSpace ℝ F) (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F) (_ : T ∈ ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F), True",
+      "ComplexHardyQuotient.not_dense_NA_strictConvex": "∃ (F : Type u_1) (inst : NormedAddCommGroup F) (inst_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : StrictConvexSpace ℝ F) (_ : 2 ≤ Module.rank ℂ F), True",
+      "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two": "∃ (F : Type u_1) (inst : NormedAddCommGroup F) (inst_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : StrictConvexSpace ℝ F) (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F) (_ : FiniteDimensional ℂ ↥(↑T).range) (_ : 2 ≤ Module.rank ℂ ↥(↑T).range), True",
+      "ComplexHardyQuotient.not_hasPropertyB_strictConvex": "∃ (F : Type u_1) (inst : NormedAddCommGroup F) (inst_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : StrictConvexSpace ℝ F) (_ : 2 ≤ Module.rank ℂ F), True",
+      "ComplexHardyQuotient.not_hasPropertyB_piLp": "∃ (n : ℕ) (_ : 2 ≤ n) (p : ENNReal) (_ : Fact (1 ≤ p)) (_ : 1 < p) (_ : p < ⊤), True",
+      "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo": "True",
+      "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints": "∃ (F : Type u_1) (inst : NormedAddCommGroup F) (inst_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : 2 ≤ Module.rank ℂ F) (U : Set ↑(Metric.sphere 0 1)) (_ : IsOpen U) (_ : U.Nonempty) (_ : Subtype.val '' U ⊆ Set.extremePoints ℝ (Metric.closedBall 0 1)), True",
+      "ComplexHardyQuotient.norm_explicitOpT0": "∃ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)) (_ : ComplexHardyQuotient.IsExplicitOpT0 T₀), True",
+      "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one": "∃ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)) (_ : ComplexHardyQuotient.IsExplicitOpT0 T₀), True"
+    },
+    "witnesses": {
+      "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0": [],
+      "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints": [
+        "ComplexHardyQuotient.Sanity.witness_exists_rank_two_not_mem_closure_NA_of_open_extremePoints"
+      ],
+      "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one": [
+        "ComplexHardyQuotient.Sanity.witness_infDist_explicitOpT0_NA_eq_one",
+        "ComplexHardyQuotient.Sanity.witness_norm_explicitOpT0"
+      ],
+      "ComplexHardyQuotient.norm_explicitOpT0": [
+        "ComplexHardyQuotient.Sanity.witness_infDist_explicitOpT0_NA_eq_one",
+        "ComplexHardyQuotient.Sanity.witness_norm_explicitOpT0"
+      ],
+      "ComplexHardyQuotient.not_dense_NA_strictConvex": [
+        "ComplexHardyQuotient.Sanity.witness_not_dense_NA_strictConvex",
+        "ComplexHardyQuotient.Sanity.witness_not_hasPropertyB_strictConvex"
+      ],
+      "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo": [],
+      "ComplexHardyQuotient.not_hasPropertyB_piLp": [
+        "ComplexHardyQuotient.Sanity.witness_not_hasPropertyB_piLp"
+      ],
+      "ComplexHardyQuotient.not_hasPropertyB_strictConvex": [
+        "ComplexHardyQuotient.Sanity.witness_not_dense_NA_strictConvex",
+        "ComplexHardyQuotient.Sanity.witness_not_hasPropertyB_strictConvex"
+      ],
+      "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two": [
+        "ComplexHardyQuotient.Sanity.witness_not_mem_closure_NA_of_finite_rank_ge_two"
+      ],
+      "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint": [
+        "ComplexHardyQuotient.Sanity.witness_rank_eq_one_of_attainsNorm_extremePoint"
+      ],
+      "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex": [
+        "ComplexHardyQuotient.Sanity.witness_rank_le_one_of_mem_NA_strictConvex"
+      ]
+    },
+    "surface": [
+      "ComplexHardyQuotient.IsExplicitOpT0",
+      "ComplexHardyQuotient.quotientMap",
+      "ComplexHardyQuotient.H1Zero",
+      "ComplexHardyQuotient.fourierSubmodule",
+      "ComplexHardyQuotient.circleMeasure",
+      "ComplexHardyQuotient.CircleT",
+      "ComplexHardyQuotient.L1Circle",
+      "ComplexHardyQuotient.HardyQuotient",
+      "ComplexHardyQuotient.HInfty",
+      "ComplexHardyQuotient.LInftyCircle",
+      "ComplexHardyQuotient.NA",
+      "ComplexHardyQuotient.AttainsNorm",
+      "ComplexHardyQuotient.HasPropertyB"
+    ],
+    "domain_model_surface": [
+      "ComplexHardyQuotient.IsExplicitOpT0",
+      "ComplexHardyQuotient.quotientMap",
+      "ComplexHardyQuotient.H1Zero",
+      "ComplexHardyQuotient.fourierSubmodule",
+      "ComplexHardyQuotient.circleMeasure",
+      "ComplexHardyQuotient.CircleT",
+      "ComplexHardyQuotient.L1Circle",
+      "ComplexHardyQuotient.HardyQuotient",
+      "ComplexHardyQuotient.HInfty",
+      "ComplexHardyQuotient.LInftyCircle",
+      "ComplexHardyQuotient.NA",
+      "ComplexHardyQuotient.AttainsNorm",
+      "ComplexHardyQuotient.HasPropertyB"
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.Sanity.sanityNatMeasure"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanityNatMeasure_isFiniteMeasure",
+        "statement": "MeasureTheory.IsFiniteMeasure ComplexHardyQuotient.Sanity.sanityNatMeasure"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.HardyQuotient",
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.L1Circle._proof_1",
+          "ComplexHardyQuotient.H1Zero",
+          "ComplexHardyQuotient.quotientMap"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_quotientMap_pos",
+        "statement": "ComplexHardyQuotient.quotientMap 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.AttainsNorm"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_attainsNorm_pos",
+        "statement": "ComplexHardyQuotient.AttainsNorm (ContinuousLinearMap.id ℂ ℂ)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComplexHardyQuotient.IsExplicitOpT0",
+          "ComplexHardyQuotient.HardyQuotient",
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.H1Zero"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_isExplicitOpT0_neg",
+        "statement": "¬ComplexHardyQuotient.IsExplicitOpT0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.L1Circle._proof_1",
+          "ComplexHardyQuotient.H1Zero"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_H1Zero_neg",
+        "statement": "fourierLp 1 0 ∉ ComplexHardyQuotient.H1Zero"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComplexHardyQuotient.HardyQuotient",
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.L1Circle._proof_1",
+          "ComplexHardyQuotient.H1Zero",
+          "ComplexHardyQuotient.quotientMap"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_quotientMap_neg",
+        "statement": "ComplexHardyQuotient.quotientMap (fourierLp 1 0) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComplexHardyQuotient.HasPropertyB",
+          "ComplexHardyQuotient.Sanity.sanityStrictlyConvexC0",
+          "ComplexHardyQuotient.Sanity.instNormedAddCommGroupSanityStrictlyConvexC0",
+          "ComplexHardyQuotient.Sanity.instNormedSpaceComplexSanityStrictlyConvexC0"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_hasPropertyB_neg",
+        "statement": "¬ComplexHardyQuotient.HasPropertyB ComplexHardyQuotient.Sanity.sanityStrictlyConvexC0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.LInftyCircle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.L1Circle._proof_1",
+          "ComplexHardyQuotient.HInfty"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_HInfty_pos",
+        "statement": "fourierLp ⊤ 0 ∈ ComplexHardyQuotient.HInfty"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.HardyQuotient",
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.H1Zero"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.witness_rank_eq_one_of_attainsNorm_extremePoint",
+        "statement": "∃ (F : Type) (x : NormedAddCommGroup F) (x_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F) (_ : ‖T‖ = 1) (x_4 : ComplexHardyQuotient.HardyQuotient) (_ : ‖x_4‖ = 1) (_ : ‖T x_4‖ = 1) (_ : T x_4 ∈ Set.extremePoints ℝ (Metric.closedBall 0 1)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComplexHardyQuotient.Sanity.witness_not_dense_NA_strictConvex",
+        "statement": "∃ (F : Type) (x : NormedAddCommGroup F) (x_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : StrictConvexSpace ℝ F) (_ : 2 ≤ Module.rank ℂ F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.NA"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_NA_pos",
+        "statement": "ContinuousLinearMap.id ℂ ℂ ∈ ComplexHardyQuotient.NA ℂ ℂ"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.fourierSubmodule"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_fourierSubmodule_neg",
+        "statement": "fourierLp 1 0 ∉ ComplexHardyQuotient.fourierSubmodule 1 ⋯ fun (x : ℤ) => x ≤ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.HardyQuotient",
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.H1Zero",
+          "ComplexHardyQuotient.IsExplicitOpT0"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.witness_infDist_explicitOpT0_NA_eq_one",
+        "statement": "∃ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)) (_ : ComplexHardyQuotient.IsExplicitOpT0 T₀), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComplexHardyQuotient.AttainsNorm"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_attainsNorm_neg",
+        "statement": "¬ComplexHardyQuotient.AttainsNorm 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.HardyQuotient",
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.H1Zero",
+          "ComplexHardyQuotient.NA"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.witness_rank_le_one_of_mem_NA_strictConvex",
+        "statement": "∃ (F : Type) (x : NormedAddCommGroup F) (x_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : StrictConvexSpace ℝ F) (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F) (_ : T ∈ ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.L1Circle._proof_1",
+          "ComplexHardyQuotient.H1Zero"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_H1Zero_pos",
+        "statement": "fourierLp 1 1 ∈ ComplexHardyQuotient.H1Zero"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComplexHardyQuotient.Sanity.witness_not_hasPropertyB_strictConvex",
+        "statement": "∃ (F : Type) (x : NormedAddCommGroup F) (x_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : StrictConvexSpace ℝ F) (_ : 2 ≤ Module.rank ℂ F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.fourierSubmodule"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_fourierSubmodule_pos",
+        "statement": "fourierLp 1 1 ∈ ComplexHardyQuotient.fourierSubmodule 1 ⋯ fun (x : ℤ) => x ≤ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.HardyQuotient",
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.H1Zero",
+          "ComplexHardyQuotient.IsExplicitOpT0"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.witness_norm_explicitOpT0",
+        "statement": "∃ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)) (_ : ComplexHardyQuotient.IsExplicitOpT0 T₀), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComplexHardyQuotient.LInftyCircle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.L1Circle._proof_1",
+          "ComplexHardyQuotient.HInfty"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_HInfty_neg",
+        "statement": "fourierLp ⊤ (-1) ∉ ComplexHardyQuotient.HInfty"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.HardyQuotient",
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.H1Zero",
+          "ComplexHardyQuotient.IsExplicitOpT0"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_isExplicitOpT0_pos",
+        "statement": "∃ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)), ComplexHardyQuotient.IsExplicitOpT0 T₀"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.HardyQuotient",
+          "ComplexHardyQuotient.L1Circle",
+          "ComplexHardyQuotient.CircleT",
+          "ComplexHardyQuotient.circleMeasure",
+          "ComplexHardyQuotient.H1Zero"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.witness_not_mem_closure_NA_of_finite_rank_ge_two",
+        "statement": "∃ (F : Type) (x : NormedAddCommGroup F) (x_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : StrictConvexSpace ℝ F) (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F) (_ : FiniteDimensional ℂ ↥(↑T).range) (_ : 2 ≤ Module.rank ℂ ↥(↑T).range), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComplexHardyQuotient.Sanity.witness_not_hasPropertyB_piLp",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (p : ENNReal) (_ : Fact (1 ≤ p)) (_ : 1 < p) (_ : p < ⊤), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ComplexHardyQuotient.NA"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_NA_neg",
+        "statement": "0 ∉ ComplexHardyQuotient.NA (EuclideanSpace ℂ (Fin 0)) ℂ"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ComplexHardyQuotient.Sanity.witness_exists_rank_two_not_mem_closure_NA_of_open_extremePoints",
+        "statement": "∃ (F : Type) (x : NormedAddCommGroup F) (x_1 : NormedSpace ℂ F) (_ : CompleteSpace F) (_ : 2 ≤ Module.rank ℂ F) (U : Set ↑(Metric.sphere 0 1)) (_ : IsOpen U) (_ : U.Nonempty) (_ : Subtype.val '' U ⊆ Set.extremePoints ℝ (Metric.closedBall 0 1)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ComplexHardyQuotient.HasPropertyB"
+        ],
+        "name": "ComplexHardyQuotient.Sanity.sanity_hasPropertyB_pos",
+        "statement": "ComplexHardyQuotient.HasPropertyB (EuclideanSpace ℂ (Fin 0))"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "ComplexHardyQuotient.Sanity.sanity_H1Zero_pos",
+        "ComplexHardyQuotient.Sanity.sanity_HInfty_pos",
+        "ComplexHardyQuotient.Sanity.sanity_NA_pos",
+        "ComplexHardyQuotient.Sanity.sanity_attainsNorm_pos",
+        "ComplexHardyQuotient.Sanity.sanity_fourierSubmodule_pos",
+        "ComplexHardyQuotient.Sanity.sanity_hasPropertyB_pos",
+        "ComplexHardyQuotient.Sanity.sanity_isExplicitOpT0_pos",
+        "ComplexHardyQuotient.Sanity.sanity_quotientMap_pos"
+      ],
+      "negative": [
+        "ComplexHardyQuotient.Sanity.sanity_H1Zero_neg",
+        "ComplexHardyQuotient.Sanity.sanity_HInfty_neg",
+        "ComplexHardyQuotient.Sanity.sanity_NA_neg",
+        "ComplexHardyQuotient.Sanity.sanity_attainsNorm_neg",
+        "ComplexHardyQuotient.Sanity.sanity_fourierSubmodule_neg",
+        "ComplexHardyQuotient.Sanity.sanity_hasPropertyB_neg",
+        "ComplexHardyQuotient.Sanity.sanity_isExplicitOpT0_neg",
+        "ComplexHardyQuotient.Sanity.sanity_quotientMap_neg"
+      ]
+    }
+  },
+  "omitted_internal_source_files": 1,
+  "reader_copy_rewrites": {
+    "ComplexHardyQuotient/Sanity.lean": {
+      "source_sha256": "d07e8586d716b73d0843dbea5bbfb3cfec635124eeb69a67d9a925041174768a",
+      "reader_sha256": "0f82a13fdc2eb1aa7c6e8c1983641664084e599fa3f60743cb7f163b4a1140e7",
+      "reason": "spec-import-rewrite"
+    }
+  }
+}

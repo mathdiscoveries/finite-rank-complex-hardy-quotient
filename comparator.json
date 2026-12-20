@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0",
+    "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint",
+    "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex",
+    "ComplexHardyQuotient.not_dense_NA_strictConvex",
+    "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two",
+    "ComplexHardyQuotient.not_hasPropertyB_strictConvex",
+    "ComplexHardyQuotient.not_hasPropertyB_piLp",
+    "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo",
+    "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints",
+    "ComplexHardyQuotient.norm_explicitOpT0",
+    "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

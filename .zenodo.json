@@ -1,0 +1,130 @@
+{
+  "title": "Norm-Attaining Operators from Complex L¹(𝕋)/H¹₀ into Strictly Convex Spaces Have Rank at Most One (Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Standalone pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization for complex scalars only, proving that for X = L¹(𝕋)/H¹₀, every norm-one bounded complex-linear operator T : X -> F attaining its norm at a unit vector mapped to an extreme point of B_F has rank one. Consequently, for every strictly convex complex Banach space F with dim F >= 2 (including complex l_p^n for 1 < p < infinity and n >= 2, and complex l_2^2), every operator in NA(X, F) has rank at most one, no finite-rank operator of rank >= 2 lies in the operator-norm closure of NA(X, F), NA(X, F) is not dense in L(X, F), and F fails Lindenstrauss's property B. Also proves the open-extreme-points rank-two non-approximability theorem, the isometric dual identification X* = H^infinity, and exact norm sqrt(2) and distance 1 to NA(X, l_2^2) for T_0(Q g) = (integral g dm, integral z g dm). Does not resolve the real-scalar finite-rank norm-attaining density question. Standard axioms only, zero sorry in proofs, zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "apache-2.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/finite-rank-complex-hardy-quotient",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1090/S0002-9904-1961-10514-4",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02759700",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02760634",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/S0308210500019296",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02810578",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1006/jfan.2001.3754",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/0-387-49763-3",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/proc/12964",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.14708/cm.v55i2.1104",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1504.01016",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/s13398-015-0219-5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9783110656756-013",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s13398-020-00974-5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jfa.2024.110815",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1502.07084",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1905.08272",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2006.09871",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2008.00845",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2406.07273",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2611.28352",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formalization",
+    "Banach spaces",
+    "norm-attaining operators",
+    "Lindenstrauss property B",
+    "Hardy space",
+    "strictly convex",
+    "complex scalars"
+  ]
+}

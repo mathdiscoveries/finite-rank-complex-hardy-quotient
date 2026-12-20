@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Norm-Attaining Operators from Complex L¹(𝕋)/H¹₀ into Strictly Convex Spaces Have Rank at Most One (Lean 4 Formalization)"
+message: "If you use this formalization, please cite it as below."
+type: software
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+url: "https://mathdiscoveries.org/results/finite-rank-complex-hardy-quotient"

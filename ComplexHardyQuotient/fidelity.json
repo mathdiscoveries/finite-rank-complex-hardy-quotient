@@ -1,0 +1,148 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "target": "ComplexHardyQuotient",
+  "sources_sha256": "4a8d92971336df8668a4d719157ff6efc0f9ae8e7eea3efc119f23cc476b77af",
+  "claims": [
+    {
+      "claim_id": "D",
+      "informal_statement": "`H¹₀` is closed in `L¹(𝕋)`, the pairing `⟨f, Q g⟩ = ∫ f g dm` identifies `X*` isometrically with `H∞`, and `T₀(Q g) = (∫ g dm, ∫ z g dm)` defines a bounded linear operator `T₀ : X → ℓ₂²(ℂ)`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0",
+      "lean_statement_sha256": "9a6a35f1fa40d1f0944681dde4dede324f3fec43a5f3adbb4a179cb9cbcd21b9",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "T1",
+      "informal_statement": "Let `F` be a complex Banach space and let `T : X → F` be a bounded linear operator with `‖T‖ = 1`. If `‖x‖ = 1`, `‖T x‖ = 1`, and `T x` is an extreme point of `B_F`, then `T` has rank one.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint",
+      "lean_statement_sha256": "6332b729354ff0236302720d9ef8a2d9f02af3b133830ed6f538dfd7405869ba",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComplexHardyQuotient.Sanity.witness_rank_eq_one_of_attainsNorm_extremePoint"
+    },
+    {
+      "claim_id": "C2a",
+      "informal_statement": "Let `F` be a strictly convex complex Banach space. Then every operator in `NA(X, F)` has rank at most one (in particular for `dim F ≥ 2`).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex",
+      "lean_statement_sha256": "d135a24141464557f441fbef50cd8d296b83f48ae6424e59ced04950b7bf71cc",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComplexHardyQuotient.Sanity.witness_rank_le_one_of_mem_NA_strictConvex"
+    },
+    {
+      "claim_id": "C2b",
+      "informal_statement": "Let `F` be a strictly convex complex Banach space with `dim F ≥ 2`. Then `NA(X, F)` is not dense in `L(X, F)`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.not_dense_NA_strictConvex",
+      "lean_statement_sha256": "a0e4d07abb89bd5638c1991e4efd30098d4b779c19d3343d2cfb75896a68af42",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComplexHardyQuotient.Sanity.witness_not_dense_NA_strictConvex"
+    },
+    {
+      "claim_id": "C2c",
+      "informal_statement": "Let `F` be a strictly convex complex Banach space. Then no operator of finite rank `≥ 2` in `L(X, F)` is a limit of norm-attaining operators.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two",
+      "lean_statement_sha256": "419bdf4e49baaab0bf6c0829cb9df9c18b18287afec9821321da5f1634a8ad37",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComplexHardyQuotient.Sanity.witness_not_mem_closure_NA_of_finite_rank_ge_two"
+    },
+    {
+      "claim_id": "C2d",
+      "informal_statement": "Let `F` be a strictly convex complex Banach space with `dim F ≥ 2`. Then `F` fails Lindenstrauss's property B.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.not_hasPropertyB_strictConvex",
+      "lean_statement_sha256": "4b647fd77698c82daafc2136104d0b9959cf75b9cdc3005cff8a4acdb6d6fa79",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComplexHardyQuotient.Sanity.witness_not_hasPropertyB_strictConvex"
+    },
+    {
+      "claim_id": "C2e",
+      "informal_statement": "For every `1 < p < ∞` and integer `n ≥ 2`, `ℓ_p^n(ℂ)` is a strictly convex complex Banach space of dimension at least two, `NA(X, ℓ_p^n(ℂ))` is not dense in `L(X, ℓ_p^n(ℂ))`, and `ℓ_p^n(ℂ)` fails Lindenstrauss's property B.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.not_hasPropertyB_piLp",
+      "lean_statement_sha256": "df9314c455b1fa7b695c917738eb4b8a9d48eed382630fa9af8eac61ab543611",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComplexHardyQuotient.Sanity.witness_not_hasPropertyB_piLp"
+    },
+    {
+      "claim_id": "C2e'",
+      "informal_statement": "Complex `ℓ₂²(ℂ)` is strictly convex, `NA(X, ℓ₂²(ℂ))` is not dense in `L(X, ℓ₂²(ℂ))`, and `ℓ₂²(ℂ)` fails Lindenstrauss's property B.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo",
+      "lean_statement_sha256": "f9a38d95187188c40f49c1463503ff1b4b395ecf1bcbda7be6a9f65b3e3bd98d",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "T3",
+      "informal_statement": "Let `F` be a complex Banach space with `dim F ≥ 2` such that the extreme points of `B_F` contain a nonempty relatively open subset of `S_F`. Then some operator of rank two in `L(X, F)` is not a limit of operators in `NA(X, F)`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints",
+      "lean_statement_sha256": "b3a2f130c311e93786395836bd5ccadf5cf6d1b1f61413bf6993a7837d045cec",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComplexHardyQuotient.Sanity.witness_exists_rank_two_not_mem_closure_NA_of_open_extremePoints"
+    },
+    {
+      "claim_id": "P4a",
+      "informal_statement": "For the explicit operator `T₀ : X → ℓ₂²(ℂ)` given by `T₀(Q g) = (∫ g dm, ∫ z g dm)`, its operator norm is `‖T₀‖ = √2`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.norm_explicitOpT0",
+      "lean_statement_sha256": "82354871bd8115183a99a543f9ad2d026b1e78f66f5e1c1641e86a2336425c1f",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComplexHardyQuotient.Sanity.witness_norm_explicitOpT0"
+    },
+    {
+      "claim_id": "P4bc",
+      "informal_statement": "For the explicit operator `T₀ : X → ℓ₂²(ℂ)` given by `T₀(Q g) = (∫ g dm, ∫ z g dm)`, the operator-norm distance from `T₀` to `NA(X, ℓ₂²(ℂ))` is exactly `1`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one",
+      "lean_statement_sha256": "9f8e7b37b834bc9c7b3ef8d90eb7a61c5dc6e3c2dff9e5197b72ac90a9469a6c",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ComplexHardyQuotient.Sanity.witness_infDist_explicitOpT0_NA_eq_one"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "ComplexHardyQuotient.IsExplicitOpT0",
+      "kind": "junk_value_api",
+      "justification": "Every g in complex L¹ is integrable. The continuous character fourier 1 has modulus one, so its product with g is measurable up to a.e. equality and has the same integrable norm. Both Bochner integrals are genuine and independent of representatives."
+    },
+    {
+      "declaration": "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0",
+      "kind": "junk_value_api",
+      "justification": "Every f in H∞ is essentially bounded, and g is in L¹. Their a.e. strongly measurable product satisfies |fg| ≤ ‖f‖∞ |g| a.e., hence is Bochner integrable in ℂ. The two operator coordinates likewise integrate g and a unit-modulus character times g."
+    },
+    {
+      "declaration": "ComplexHardyQuotient.norm_explicitOpT0",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt has the fixed argument (2 : ℝ) > 0, so it is the ordinary positive square root and cannot take the negative-input default."
+    }
+  ],
+  "shipped_source_files": 10,
+  "omitted_internal_source_files": 1
+}

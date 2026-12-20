@@ -1,0 +1,220 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "ComplexHardyQuotient.AttainsNorm",
+      "type": "{E : Type u_1} →\n  {F : Type u_2} →\n    [inst : SeminormedAddCommGroup E] →\n      [inst_1 : NormedSpace ℂ E] → [inst_2 : SeminormedAddCommGroup F] → [inst_3 : NormedSpace ℂ F] → (E →L[ℂ] F) → Prop",
+      "value": "fun {E : Type u_1} {F : Type u_2} [SeminormedAddCommGroup E] [NormedSpace ℂ E] [SeminormedAddCommGroup F]\n    [NormedSpace ℂ F] (T : E →L[ℂ] F) =>\n  ∃ (x : E), ‖x‖ = 1 ∧ ‖T x‖ = ‖T‖",
+      "value_typed": "fun {E : Type u_1} {F : Type u_2} [SeminormedAddCommGroup E] [NormedSpace ℂ E] [SeminormedAddCommGroup F]\n    [NormedSpace ℂ F] (T : E →L[ℂ] F) =>\n  ∃ (x : E), ‖x‖ = 1 ∧ ‖(T : E → F) x‖ = ‖T‖"
+    },
+    {
+      "kind": "def",
+      "name": "ComplexHardyQuotient.CircleT",
+      "type": "Type",
+      "value": "AddCircle 1"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComplexHardyQuotient.H1Zero.eq_1",
+          "statement": "ComplexHardyQuotient.H1Zero = ComplexHardyQuotient.fourierSubmodule 1 ComplexHardyQuotient.H1Zero._proof_1 fun (x : ℤ) => x ≤ 0"
+        }
+      ],
+      "kind": "def",
+      "name": "ComplexHardyQuotient.H1Zero",
+      "type": "Submodule ℂ ComplexHardyQuotient.L1Circle",
+      "value": "ComplexHardyQuotient.fourierSubmodule 1 ComplexHardyQuotient.H1Zero._proof_1 fun (x : ℤ) => x ≤ 0"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComplexHardyQuotient.HInfty.eq_1",
+          "statement": "ComplexHardyQuotient.HInfty = ComplexHardyQuotient.fourierSubmodule ⊤ ComplexHardyQuotient.HInfty._proof_1 fun (x : ℤ) => x < 0"
+        }
+      ],
+      "kind": "def",
+      "name": "ComplexHardyQuotient.HInfty",
+      "type": "Submodule ℂ ComplexHardyQuotient.LInftyCircle",
+      "value": "ComplexHardyQuotient.fourierSubmodule ⊤ ComplexHardyQuotient.HInfty._proof_1 fun (x : ℤ) => x < 0"
+    },
+    {
+      "kind": "def",
+      "name": "ComplexHardyQuotient.HardyQuotient",
+      "type": "Type",
+      "value": "ComplexHardyQuotient.L1Circle ⧸ ComplexHardyQuotient.H1Zero"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComplexHardyQuotient.HasPropertyB.eq_1",
+          "statement": "∀ (F : Type u_1) [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F], ComplexHardyQuotient.HasPropertyB F = ∀ (Y : Type) [inst_2 : NormedAddCommGroup Y] [inst_3 : NormedSpace ℂ Y] [CompleteSpace Y] [Nontrivial Y], Dense (ComplexHardyQuotient.NA Y F)"
+        }
+      ],
+      "kind": "def",
+      "name": "ComplexHardyQuotient.HasPropertyB",
+      "type": "(F : Type u_1) → [inst : NormedAddCommGroup F] → [NormedSpace ℂ F] → Prop",
+      "value": "fun (F : Type u_1) [NormedAddCommGroup F] [NormedSpace ℂ F] =>\n  ∀ (Y : Type) [inst_2 : NormedAddCommGroup Y] [inst_3 : NormedSpace ℂ Y] [CompleteSpace Y] [Nontrivial Y],\n    Dense (ComplexHardyQuotient.NA Y F)"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComplexHardyQuotient.IsExplicitOpT0.eq_1",
+          "statement": "∀ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)), ComplexHardyQuotient.IsExplicitOpT0 T₀ = ∀ (g : ComplexHardyQuotient.L1Circle), (T₀ : ComplexHardyQuotient.HardyQuotient → EuclideanSpace ℂ (Fin 2)) ((ComplexHardyQuotient.quotientMap : ComplexHardyQuotient.L1Circle → ComplexHardyQuotient.HardyQuotient) g) = !₂[∫ (t : ComplexHardyQuotient.CircleT), (↑(↑g : ComplexHardyQuotient.CircleT →ₘ[ComplexHardyQuotient.circleMeasure] ℂ) : ComplexHardyQuotient.CircleT → ℂ) t ∂ComplexHardyQuotient.circleMeasure, ∫ (t : ComplexHardyQuotient.CircleT), (fourier 1 : AddCircle 1 → ℂ) t * (↑(↑g : ComplexHardyQuotient.CircleT →ₘ[ComplexHardyQuotient.circleMeasure] ℂ) : ComplexHardyQuotient.CircleT → ℂ) t ∂ComplexHardyQuotient.circleMeasure]"
+        }
+      ],
+      "kind": "def",
+      "name": "ComplexHardyQuotient.IsExplicitOpT0",
+      "type": "(ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)) → Prop",
+      "value": "fun (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)) =>\n  ∀ (g : ComplexHardyQuotient.L1Circle),\n    T₀ (ComplexHardyQuotient.quotientMap g) =\n      !₂[∫ (t : ComplexHardyQuotient.CircleT), ↑↑g t ∂ComplexHardyQuotient.circleMeasure,\n        ∫ (t : ComplexHardyQuotient.CircleT), (fourier 1) t * ↑↑g t ∂ComplexHardyQuotient.circleMeasure]",
+      "value_typed": "fun (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)) =>\n  ∀ (g : ComplexHardyQuotient.L1Circle),\n    (T₀ : ComplexHardyQuotient.HardyQuotient → EuclideanSpace ℂ (Fin 2))\n        ((ComplexHardyQuotient.quotientMap : ComplexHardyQuotient.L1Circle → ComplexHardyQuotient.HardyQuotient) g) =\n      !₂[∫ (t : ComplexHardyQuotient.CircleT),\n          (↑(↑g : ComplexHardyQuotient.CircleT →ₘ[ComplexHardyQuotient.circleMeasure] ℂ) :\n              ComplexHardyQuotient.CircleT → ℂ)\n            t ∂ComplexHardyQuotient.circleMeasure,\n        ∫ (t : ComplexHardyQuotient.CircleT),\n          (fourier 1 : AddCircle 1 → ℂ) t *\n            (↑(↑g : ComplexHardyQuotient.CircleT →ₘ[ComplexHardyQuotient.circleMeasure] ℂ) :\n                ComplexHardyQuotient.CircleT → ℂ)\n              t ∂ComplexHardyQuotient.circleMeasure]"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComplexHardyQuotient.L1Circle.eq_1",
+          "statement": "ComplexHardyQuotient.L1Circle = ↥(MeasureTheory.Lp ℂ 1 ComplexHardyQuotient.circleMeasure)"
+        }
+      ],
+      "kind": "def",
+      "name": "ComplexHardyQuotient.L1Circle",
+      "type": "Type",
+      "value": "↥(MeasureTheory.Lp ℂ 1 ComplexHardyQuotient.circleMeasure)"
+    },
+    {
+      "kind": "def",
+      "name": "ComplexHardyQuotient.LInftyCircle",
+      "type": "Type",
+      "value": "↥(MeasureTheory.Lp ℂ ⊤ ComplexHardyQuotient.circleMeasure)"
+    },
+    {
+      "kind": "def",
+      "name": "ComplexHardyQuotient.NA",
+      "type": "(E : Type u_1) →\n  (F : Type u_2) →\n    [inst : SeminormedAddCommGroup E] →\n      [inst_1 : NormedSpace ℂ E] → [inst_2 : SeminormedAddCommGroup F] → [inst_3 : NormedSpace ℂ F] → Set (E →L[ℂ] F)",
+      "value": "fun (E : Type u_1) (F : Type u_2) [SeminormedAddCommGroup E] [NormedSpace ℂ E] [SeminormedAddCommGroup F]\n    [NormedSpace ℂ F] =>\n  {T : E →L[ℂ] F | ComplexHardyQuotient.AttainsNorm T}"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComplexHardyQuotient.circleMeasure.eq_1",
+          "statement": "ComplexHardyQuotient.circleMeasure = AddCircle.haarAddCircle"
+        }
+      ],
+      "kind": "def",
+      "name": "ComplexHardyQuotient.circleMeasure",
+      "type": "MeasureTheory.Measure ComplexHardyQuotient.CircleT",
+      "value": "AddCircle.haarAddCircle"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComplexHardyQuotient.fourierSubmodule.eq_1",
+          "statement": "∀ (p : ENNReal) (hp : 1 ≤ p) (P : ℤ → Prop), ComplexHardyQuotient.fourierSubmodule p hp P = { carrier := {h : ↥(MeasureTheory.Lp ℂ p ComplexHardyQuotient.circleMeasure) | ∀ (n : ℤ), P n → fourierCoeff (↑(↑h : ComplexHardyQuotient.CircleT →ₘ[ComplexHardyQuotient.circleMeasure] ℂ) : ComplexHardyQuotient.CircleT → ℂ) n = 0}, add_mem' := ⋯, zero_mem' := ⋯, smul_mem' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "ComplexHardyQuotient.fourierSubmodule",
+      "type": "(p : ENNReal) → 1 ≤ p → (ℤ → Prop) → Submodule ℂ ↥(MeasureTheory.Lp ℂ p ComplexHardyQuotient.circleMeasure)",
+      "value": "fun (p : ENNReal) (hp : 1 ≤ p) (P : ℤ → Prop) =>\n  {\n    carrier :=\n      {h : ↥(MeasureTheory.Lp ℂ p ComplexHardyQuotient.circleMeasure) | ∀ (n : ℤ), P n → fourierCoeff (↑↑h) n = 0},\n    add_mem' := ⋯, zero_mem' := ⋯, smul_mem' := ⋯ }",
+      "value_typed": "fun (p : ENNReal) (hp : 1 ≤ p) (P : ℤ → Prop) =>\n  {\n    carrier :=\n      {h : ↥(MeasureTheory.Lp ℂ p ComplexHardyQuotient.circleMeasure) |\n        ∀ (n : ℤ),\n          P n →\n            fourierCoeff\n                (↑(↑h : ComplexHardyQuotient.CircleT →ₘ[ComplexHardyQuotient.circleMeasure] ℂ) :\n                  ComplexHardyQuotient.CircleT → ℂ)\n                n =\n              0},\n    add_mem' := ⋯, zero_mem' := ⋯, smul_mem' := ⋯ }"
+    },
+    {
+      "equations": [
+        {
+          "name": "ComplexHardyQuotient.quotientMap.eq_1",
+          "statement": "ComplexHardyQuotient.quotientMap = ComplexHardyQuotient.H1Zero.mkQ.mkContinuous 1 ComplexHardyQuotient.quotientMap._proof_1"
+        }
+      ],
+      "kind": "def",
+      "name": "ComplexHardyQuotient.quotientMap",
+      "type": "ComplexHardyQuotient.L1Circle →L[ℂ] ComplexHardyQuotient.HardyQuotient",
+      "value": "ComplexHardyQuotient.H1Zero.mkQ.mkContinuous 1 ComplexHardyQuotient.quotientMap._proof_1"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "ComplexHardyQuotient.IsExplicitOpT0",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ComplexHardyQuotient.norm_explicitOpT0",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "theorems": [
+    {
+      "name": "ComplexHardyQuotient.dual_isometry_HInfty_and_explicitOpT0",
+      "statement": "IsClosed ↑ComplexHardyQuotient.H1Zero ∧ (∃ (Φ : ↥ComplexHardyQuotient.HInfty ≃ₗᵢ[ℂ] StrongDual ℂ ComplexHardyQuotient.HardyQuotient), ∀ (f : ↥ComplexHardyQuotient.HInfty) (g : ComplexHardyQuotient.L1Circle), (Φ f) (ComplexHardyQuotient.quotientMap g) = ∫ (t : ComplexHardyQuotient.CircleT), ↑↑↑f t * ↑↑g t ∂ComplexHardyQuotient.circleMeasure) ∧ ∃ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)), ComplexHardyQuotient.IsExplicitOpT0 T₀",
+      "statement_sha256": "9a6a35f1fa40d1f0944681dde4dede324f3fec43a5f3adbb4a179cb9cbcd21b9",
+      "statement_typed": "IsClosed (↑ComplexHardyQuotient.H1Zero : Set ComplexHardyQuotient.L1Circle) ∧ (∃ (Φ : ↥ComplexHardyQuotient.HInfty ≃ₗᵢ[ℂ] StrongDual ℂ ComplexHardyQuotient.HardyQuotient), ∀ (f : ↥ComplexHardyQuotient.HInfty) (g : ComplexHardyQuotient.L1Circle), ((Φ : ↥ComplexHardyQuotient.HInfty → StrongDual ℂ ComplexHardyQuotient.HardyQuotient) f : ComplexHardyQuotient.HardyQuotient → ℂ) ((ComplexHardyQuotient.quotientMap : ComplexHardyQuotient.L1Circle → ComplexHardyQuotient.HardyQuotient) g) = ∫ (t : ComplexHardyQuotient.CircleT), (↑(↑(↑f : ComplexHardyQuotient.LInftyCircle) : ComplexHardyQuotient.CircleT →ₘ[ComplexHardyQuotient.circleMeasure] ℂ) : ComplexHardyQuotient.CircleT → ℂ) t * (↑(↑g : ComplexHardyQuotient.CircleT →ₘ[ComplexHardyQuotient.circleMeasure] ℂ) : ComplexHardyQuotient.CircleT → ℂ) t ∂ComplexHardyQuotient.circleMeasure) ∧ ∃ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)), ComplexHardyQuotient.IsExplicitOpT0 T₀"
+    },
+    {
+      "name": "ComplexHardyQuotient.exists_rank_two_not_mem_closure_NA_of_open_extremePoints",
+      "statement": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F], 2 ≤ Module.rank ℂ F → ∀ (U : Set ↑(Metric.sphere 0 1)), IsOpen U → U.Nonempty → Subtype.val '' U ⊆ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∃ (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F), Module.rank ℂ ↥(↑T).range = 2 ∧ T ∉ closure (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)",
+      "statement_sha256": "b3a2f130c311e93786395836bd5ccadf5cf6d1b1f61413bf6993a7837d045cec",
+      "statement_typed": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F], 2 ≤ Module.rank ℂ F → ∀ (U : Set (↑(Metric.sphere 0 1) : Type u_1)), IsOpen U → U.Nonempty → Subtype.val '' U ⊆ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∃ (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F), Module.rank ℂ ↥(↑T : ComplexHardyQuotient.HardyQuotient →ₗ[ℂ] F).range = 2 ∧ T ∉ closure (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)"
+    },
+    {
+      "name": "ComplexHardyQuotient.infDist_explicitOpT0_NA_eq_one",
+      "statement": "∀ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)), ComplexHardyQuotient.IsExplicitOpT0 T₀ → Metric.infDist T₀ (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient (EuclideanSpace ℂ (Fin 2))) = 1",
+      "statement_sha256": "9f8e7b37b834bc9c7b3ef8d90eb7a61c5dc6e3c2dff9e5197b72ac90a9469a6c"
+    },
+    {
+      "name": "ComplexHardyQuotient.norm_explicitOpT0",
+      "statement": "∀ (T₀ : ComplexHardyQuotient.HardyQuotient →L[ℂ] EuclideanSpace ℂ (Fin 2)), ComplexHardyQuotient.IsExplicitOpT0 T₀ → ‖T₀‖ = √2",
+      "statement_sha256": "82354871bd8115183a99a543f9ad2d026b1e78f66f5e1c1641e86a2336425c1f"
+    },
+    {
+      "name": "ComplexHardyQuotient.not_dense_NA_strictConvex",
+      "statement": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F], 2 ≤ Module.rank ℂ F → ¬Dense (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)",
+      "statement_sha256": "a0e4d07abb89bd5638c1991e4efd30098d4b779c19d3343d2cfb75896a68af42"
+    },
+    {
+      "name": "ComplexHardyQuotient.not_hasPropertyB_euclideanTwo",
+      "statement": "StrictConvexSpace ℝ (EuclideanSpace ℂ (Fin 2)) ∧ ¬Dense (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient (EuclideanSpace ℂ (Fin 2))) ∧ ¬ComplexHardyQuotient.HasPropertyB (EuclideanSpace ℂ (Fin 2))",
+      "statement_sha256": "f9a38d95187188c40f49c1463503ff1b4b395ecf1bcbda7be6a9f65b3e3bd98d"
+    },
+    {
+      "name": "ComplexHardyQuotient.not_hasPropertyB_piLp",
+      "statement": "∀ (n : ℕ), 2 ≤ n → ∀ (p : ENNReal) [inst : Fact (1 ≤ p)], 1 < p → p < ⊤ → StrictConvexSpace ℝ (PiLp p fun (x : Fin n) => ℂ) ∧ 2 ≤ Module.rank ℂ (PiLp p fun (x : Fin n) => ℂ) ∧ ¬Dense (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient (PiLp p fun (x : Fin n) => ℂ)) ∧ ¬ComplexHardyQuotient.HasPropertyB (PiLp p fun (x : Fin n) => ℂ)",
+      "statement_sha256": "df9314c455b1fa7b695c917738eb4b8a9d48eed382630fa9af8eac61ab543611"
+    },
+    {
+      "name": "ComplexHardyQuotient.not_hasPropertyB_strictConvex",
+      "statement": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F], 2 ≤ Module.rank ℂ F → ¬ComplexHardyQuotient.HasPropertyB F",
+      "statement_sha256": "4b647fd77698c82daafc2136104d0b9959cf75b9cdc3005cff8a4acdb6d6fa79"
+    },
+    {
+      "name": "ComplexHardyQuotient.not_mem_closure_NA_of_finite_rank_ge_two",
+      "statement": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F] (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F), FiniteDimensional ℂ ↥(↑T).range → 2 ≤ Module.rank ℂ ↥(↑T).range → T ∉ closure (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)",
+      "statement_sha256": "419bdf4e49baaab0bf6c0829cb9df9c18b18287afec9821321da5f1634a8ad37",
+      "statement_typed": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F] (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F), FiniteDimensional ℂ ↥(↑T : ComplexHardyQuotient.HardyQuotient →ₗ[ℂ] F).range → 2 ≤ Module.rank ℂ ↥(↑T : ComplexHardyQuotient.HardyQuotient →ₗ[ℂ] F).range → T ∉ closure (ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F)"
+    },
+    {
+      "name": "ComplexHardyQuotient.rank_eq_one_of_attainsNorm_extremePoint",
+      "statement": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F), ‖T‖ = 1 → ∀ {x : ComplexHardyQuotient.HardyQuotient}, ‖x‖ = 1 → ‖T x‖ = 1 → T x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → Module.rank ℂ ↥(↑T).range = 1",
+      "statement_sha256": "6332b729354ff0236302720d9ef8a2d9f02af3b133830ed6f538dfd7405869ba",
+      "statement_typed": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] (T : ComplexHardyQuotient.HardyQuotient →L[ℂ] F), ‖T‖ = 1 → ∀ {x : ComplexHardyQuotient.HardyQuotient}, ‖x‖ = 1 → ‖(T : ComplexHardyQuotient.HardyQuotient → F) x‖ = 1 → (T : ComplexHardyQuotient.HardyQuotient → F) x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → Module.rank ℂ ↥(↑T : ComplexHardyQuotient.HardyQuotient →ₗ[ℂ] F).range = 1"
+    },
+    {
+      "name": "ComplexHardyQuotient.rank_le_one_of_mem_NA_strictConvex",
+      "statement": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F], ∀ T ∈ ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F, Module.rank ℂ ↥(↑T).range ≤ 1",
+      "statement_sha256": "d135a24141464557f441fbef50cd8d296b83f48ae6424e59ced04950b7bf71cc",
+      "statement_typed": "∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℂ F] [CompleteSpace F] [StrictConvexSpace ℝ F], ∀ T ∈ ComplexHardyQuotient.NA ComplexHardyQuotient.HardyQuotient F, Module.rank ℂ ↥(↑T : ComplexHardyQuotient.HardyQuotient →ₗ[ℂ] F).range ≤ 1"
+    }
+  ]
+}
