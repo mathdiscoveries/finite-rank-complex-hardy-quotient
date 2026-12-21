@@ -18,12 +18,12 @@ sources:
   - title: "Norm-Attaining Operators from Complex L¹(𝕋)/H¹₀ into Strictly Convex Spaces Have Rank at Most One"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/finite-rank-complex-hardy-quotient"
+    id: "https://doi.org/10.5281/zenodo.25467591"
     type: paper
-    location: "https://mathdiscoveries.org/results/finite-rank-complex-hardy-quotient"
+    location: "https://doi.org/10.5281/zenodo.25467591"
     relationship: formalizes
     author_endorsement: participated
-    note: "Standalone formalization archive (complex scalars only; 11 compared declarations). Does not resolve the real-scalar finite-rank norm-attaining density question. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Standalone formalization archive (complex scalars only; 11 compared declarations). Does not resolve the real-scalar finite-rank norm-attaining density question. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/finite-rank-complex-hardy-quotient."
   - title: "A proof that every Banach space is subreflexive"
     authors:
       - "Errett Bishop"

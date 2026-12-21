@@ -11,6 +11,11 @@
   "license": "apache-2.0",
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25467591",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/finite-rank-complex-hardy-quotient",
       "relation": "isSupplementTo",
       "scheme": "url"
