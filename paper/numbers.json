@@ -1,0 +1,202 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "theorem3_all_slacks_nonneg",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "theorem3_tightened_control_fails",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "envelope_and_midpoint_closed_forms",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop4_norm_and_distance",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lp_family_norm_and_distance",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "real_linear_rank2_attainment",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "l1_complex_rank2_attainment",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "eta_samples",
+      "note": "input_param: number of eta samples checked in (0, 1/20]",
+      "raw": "50"
+    },
+    {
+      "key": "n_grid",
+      "note": "input_param: uniform circle grid size for FFT diagnostics",
+      "raw": "8192"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "diagnostics": "Props.~\\ref{prop:T0-dist},~\\ref{prop:T0-norm} ($T_0 : X \\to \\ell_2^2(\\mathbb{C})$) & $\\sqrt{2} \\approx 1.4142$ & $1$ (exact) & Rank-2 excluded \\\\\nSec.~\\ref{sec:limits} (real-linear $\\to \\ell_2^2(\\mathbb{R})$) & $1.0000$ (complex: $1.4139$) & $1.0000$ at $Q g$ & Rank-2 attains \\\\\nSec.~\\ref{sec:limits} (complex $\\to \\ell_1^2(\\mathbb{C})$) & $1.0000$ & $1.0000$ at $Q g$ & Rank-2 attains \\\\",
+    "lp_family": "$4/3$ & $4.0000$ & $1.6818$ & $0.5946$ \\\\\n$3/2$ & $3.0000$ & $1.5874$ & $0.6300$ \\\\\n$2$ & $2.0000$ & $1.4142$ & $0.7071$ \\\\\n$3$ & $1.5000$ & $1.2599$ & $0.7937$ \\\\\n$4$ & $1.3333$ & $1.1892$ & $0.8409$ \\\\\n$8$ & $1.1429$ & $1.0905$ & $0.9170$ \\\\"
+  },
+  "values": {
+    "eta_samples": {
+      "auxiliary": false,
+      "key": "eta_samples",
+      "note": "input_param: number of eta samples checked in (0, 1/20]",
+      "ratio": null,
+      "raw": "50",
+      "tex": "50",
+      "word": "fifty"
+    },
+    "hd_l1_norm": {
+      "auxiliary": false,
+      "key": "hd_l1_norm",
+      "note": "grid sup(|f_1| + |f_2|) in Section 6 l_1^2 example",
+      "ratio": null,
+      "raw": "1.0",
+      "tex": "1.0000",
+      "word": null
+    },
+    "hd_meas_e": {
+      "auxiliary": false,
+      "key": "hd_meas_e",
+      "note": "grid measure of the phase-aligned arc E in Section 6 l_1^2 example",
+      "ratio": null,
+      "raw": "0.5",
+      "tex": "0.5000",
+      "word": null
+    },
+    "hd_val_l1": {
+      "auxiliary": false,
+      "key": "hd_val_l1",
+      "note": "grid ||T(Q g)||_1 at witness g in Section 6 l_1^2 example",
+      "ratio": null,
+      "raw": "1.0",
+      "tex": "1.0000",
+      "word": null
+    },
+    "lp_p8_norm": {
+      "auxiliary": false,
+      "key": "lp_p8_norm",
+      "note": "exact operator norm 2^(1/8) of T_0 into l_8^2(C)",
+      "ratio": null,
+      "raw": "1.0905",
+      "tex": "1.0905",
+      "word": null
+    },
+    "lp_p8_rel_gap": {
+      "auxiliary": false,
+      "key": "lp_p8_rel_gap",
+      "note": "exact relative distance 2^(-1/8) of T_0 to NA(X, l_8^2(C))",
+      "ratio": null,
+      "raw": "0.917",
+      "tex": "0.9170",
+      "word": null
+    },
+    "n_grid": {
+      "auxiliary": false,
+      "key": "n_grid",
+      "note": "input_param: uniform circle grid size for FFT diagnostics",
+      "ratio": null,
+      "raw": "8192",
+      "tex": "8192",
+      "word": "eight thousand one hundred ninety-two"
+    },
+    "rl_cplx_norm": {
+      "auxiliary": false,
+      "key": "rl_cplx_norm",
+      "note": "grid complex-linear operator norm of the same pair (sqrt 2)",
+      "ratio": null,
+      "raw": "1.4139",
+      "tex": "1.4139",
+      "word": null
+    },
+    "rl_midpoint_exact": {
+      "auxiliary": false,
+      "key": "rl_midpoint_exact",
+      "note": "closed-form midpoint-grid complex norm sqrt(2/(1+sin(pi/N))) at N=8192",
+      "ratio": null,
+      "raw": "1.4139",
+      "tex": "1.4139",
+      "word": null
+    },
+    "rl_real_norm": {
+      "auxiliary": false,
+      "key": "rl_real_norm",
+      "note": "grid real-linear operator norm in Section 6 example 1",
+      "ratio": null,
+      "raw": "1.0",
+      "tex": "1.0000",
+      "word": null
+    },
+    "rl_val1": {
+      "auxiliary": false,
+      "key": "rl_val1",
+      "note": "first real coordinate at witness g in Section 6 example 1",
+      "ratio": null,
+      "raw": "1.0",
+      "tex": "1.0000",
+      "word": null
+    },
+    "t3_ctrl_slack": {
+      "auxiliary": false,
+      "key": "t3_ctrl_slack",
+      "note": "minimum slack of the false tightened control 1 - 20*eta^2 at eta = 1/20",
+      "ratio": null,
+      "raw": "-0.0339",
+      "tex": "-0.0339",
+      "word": null
+    },
+    "t3_exact_peak": {
+      "auxiliary": false,
+      "key": "t3_exact_peak",
+      "note": "exact closed-form peak sqrt(1 + 4*eta^2) at eta = 1/20",
+      "ratio": null,
+      "raw": "1.004988",
+      "tex": "1.004988",
+      "word": null
+    },
+    "t3_far_cap": {
+      "auxiliary": false,
+      "key": "t3_far_cap",
+      "note": "quadratic far-arc cap 1 - 6*eta^2 at eta = 1/20",
+      "ratio": null,
+      "raw": "0.985",
+      "tex": "0.9850",
+      "word": null
+    },
+    "t3_far_exact": {
+      "auxiliary": false,
+      "key": "t3_far_exact",
+      "note": "exact closed-form far-arc peak sqrt(1 - 36*eta^2) + 12*eta^2 at eta = 1/20",
+      "ratio": null,
+      "raw": "0.983939",
+      "tex": "0.983939",
+      "word": null
+    },
+    "t3_quad_peak": {
+      "auxiliary": false,
+      "key": "t3_quad_peak",
+      "note": "quadratic upper cap 1 + 2*eta^2 at eta = 1/20",
+      "ratio": null,
+      "raw": "1.005",
+      "tex": "1.0050",
+      "word": null
+    }
+  }
+}
